@@ -1,0 +1,5 @@
+# HTTPS automático (Let's Encrypt) para el hostname nip.io derivado de tu IP.
+# 206-189-224-33.nip.io resuelve a 206.189.224.33 sin configurar DNS.
+206-189-224-33.nip.io {
+	reverse_proxy app:8000
+}

@@ -1,0 +1,5376 @@
+{
+  "source": "AutoTuner compatibility-list.pdf",
+  "export_date": "May 16, 2026",
+  "count": 767,
+  "entries": [
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "ME17.3.0",
+      "mcu": "TC1724",
+      "raw": "Car Bosch ME17.3.0 TC1724"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "ME7.9.10",
+      "mcu": "ST10F275",
+      "raw": "Car Bosch ME7.9.10 ST10F275"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Marelli",
+      "ecu": "8GMC",
+      "mcu": "MPC5565",
+      "raw": "Car Marelli 8GMC MPC5565"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Marelli",
+      "ecu": "8GMF",
+      "mcu": "MPC5553",
+      "raw": "Car Marelli 8GMF MPC5553"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Marelli",
+      "ecu": "8GMF",
+      "mcu": "MPC5565",
+      "raw": "Car Marelli 8GMF MPC5565"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Marelli",
+      "ecu": "8GMK",
+      "mcu": "SPC564A80",
+      "raw": "Car Marelli 8GMK SPC564A80"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Marelli",
+      "ecu": "8GMK.Fx",
+      "mcu": "SPC564A80",
+      "raw": "Car Marelli 8GMK.Fx SPC564A80"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Marelli",
+      "ecu": "8GMW",
+      "mcu": "MPC5565",
+      "raw": "Car Marelli 8GMW MPC5565"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Keihin",
+      "ecu": "TC1782",
+      "mcu": "TC1782",
+      "raw": "Car Keihin TC1782 TC1782"
+    },
+    {
+      "category": "Agri",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17CV54",
+      "mcu": "TC1767",
+      "raw": "Agri Bosch EDC17CV54 TC1767"
+    },
+    {
+      "category": "Agri",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17C81",
+      "mcu": "TC1782",
+      "raw": "Agri Bosch EDC17C81 TC1782"
+    },
+    {
+      "category": "Agri",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17CV41",
+      "mcu": "TC1797",
+      "raw": "Agri Bosch EDC17CV41 TC1797"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC15C7",
+      "mcu": "C167",
+      "raw": "Car Bosch EDC15C7 C167"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC16C39 (CAN)",
+      "mcu": "MPC562",
+      "raw": "Car Bosch EDC16C39 (CAN) MPC562"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC16C39 (K-Line)",
+      "mcu": "MPC562",
+      "raw": "Car Bosch EDC16C39 (K-Line) MPC562"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC16C8",
+      "mcu": "MPC556",
+      "raw": "Car Bosch EDC16C8 MPC556"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17C49",
+      "mcu": "TC1797",
+      "raw": "Car Bosch EDC17C49 TC1797"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17C69",
+      "mcu": "TC1793",
+      "raw": "Car Bosch EDC17C69 TC1793"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17C79",
+      "mcu": "TC1797",
+      "raw": "Car Bosch EDC17C79 TC1797"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MED17.3.1",
+      "mcu": "TC1766",
+      "raw": "Car Bosch MED17.3.1 TC1766"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MED17.3.3",
+      "mcu": "TC1793",
+      "raw": "Car Bosch MED17.3.3 TC1793"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MED17.3.5",
+      "mcu": "TC1793",
+      "raw": "Car Bosch MED17.3.5 TC1793"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MED7.1.1",
+      "mcu": "ST10C167",
+      "raw": "Car Bosch MED7.1.1 ST10C167"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "GPEC4",
+      "mcu": "MPC5674F",
+      "raw": "Car Continental GPEC4 MPC5674F"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "GPEC4LM",
+      "mcu": "MPC5674F",
+      "raw": "Car Continental GPEC4LM MPC5674F"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Marelli",
+      "ecu": "10JA",
+      "mcu": "MPC5777",
+      "raw": "Car Marelli 10JA MPC5777"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Marelli",
+      "ecu": "10JA",
+      "mcu": "TC1793",
+      "raw": "Car Marelli 10JA TC1793"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Marelli",
+      "ecu": "8GSF",
+      "mcu": "MPC5565",
+      "raw": "Car Marelli 8GSF MPC5565"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Marelli",
+      "ecu": "8GSW",
+      "mcu": "MPC5565",
+      "raw": "Car Marelli 8GSW MPC5565"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Marelli",
+      "ecu": "9GF",
+      "mcu": "SPC564A70",
+      "raw": "Car Marelli 9GF SPC564A70"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Marelli",
+      "ecu": "MJD6",
+      "mcu": "MPC563",
+      "raw": "Car Marelli MJD6 MPC563"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Marelli",
+      "ecu": "MJD8F2",
+      "mcu": "MPC5565",
+      "raw": "Car Marelli MJD8F2 MPC5565"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Marelli",
+      "ecu": "MJD8F3",
+      "mcu": "MPC5565",
+      "raw": "Car Marelli MJD8F3 MPC5565"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Marelli",
+      "ecu": "MJD9DF",
+      "mcu": "MPC5644A",
+      "raw": "Car Marelli MJD9DF MPC5644A"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "ZF",
+      "ecu": "8HP75",
+      "mcu": "SH72549",
+      "raw": "Car ZF 8HP75 SH72549"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "ZF",
+      "ecu": "8HP75",
+      "mcu": "SH7254x",
+      "raw": "Car ZF 8HP75 SH7254x"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC16C1",
+      "mcu": "MPC556",
+      "raw": "Car Bosch EDC16C1 MPC556"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17CP02",
+      "mcu": "TC1766",
+      "raw": "Car Bosch EDC17CP02 TC1766"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17CP45",
+      "mcu": "TC1797",
+      "raw": "Car Bosch EDC17CP45 TC1797"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MD1CP002",
+      "mcu": "SPC5777M",
+      "raw": "Car Bosch MD1CP002 SPC5777M"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MD1CP032",
+      "mcu": "TC299",
+      "raw": "Car Bosch MD1CP032 TC299"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MEVD17.2.6",
+      "mcu": "TC1797",
+      "raw": "Car Bosch MEVD17.2.6 TC1797"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MEVD17.2.8",
+      "mcu": "TC1797",
+      "raw": "Car Bosch MEVD17.2.8 TC1797"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MEVD17.2.G",
+      "mcu": "TC1797",
+      "raw": "Car Bosch MEVD17.2.G TC1797"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MG1CS003",
+      "mcu": "SPC5777M",
+      "raw": "Car Bosch MG1CS003 SPC5777M"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MG1CS024",
+      "mcu": "TC298",
+      "raw": "Car Bosch MG1CS024 TC298"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MG1CS049",
+      "mcu": "TC298",
+      "raw": "Car Bosch MG1CS049 TC298"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MG1CS201",
+      "mcu": "TC298",
+      "raw": "Car Bosch MG1CS201 TC298"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Siemens",
+      "ecu": "MSD80",
+      "mcu": "TC1796",
+      "raw": "Car Siemens MSD80 TC1796"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Siemens",
+      "ecu": "MSD81",
+      "mcu": "TC1796",
+      "raw": "Car Siemens MSD81 TC1796"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Siemens",
+      "ecu": "MSD85",
+      "mcu": "TC1796",
+      "raw": "Car Siemens MSD85 TC1796"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "ZF",
+      "ecu": "6HP",
+      "mcu": "MPC562",
+      "raw": "Car ZF 6HP MPC562"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "ZF",
+      "ecu": "8HP Gen3",
+      "mcu": "TC275",
+      "raw": "Car ZF 8HP Gen3 TC275"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "ZF",
+      "ecu": "8HPxx",
+      "mcu": "SH72549",
+      "raw": "Car ZF 8HPxx SH72549"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "ZF",
+      "ecu": "8HPxx",
+      "mcu": "SH7254x",
+      "raw": "Car ZF 8HPxx SH7254x"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Getrag",
+      "ecu": "7DCT300",
+      "mcu": "SH72549",
+      "raw": "Car Getrag 7DCT300 SH72549"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Hitachi",
+      "ecu": "BED436",
+      "mcu": "SH72533",
+      "raw": "Car Hitachi BED436 SH72533"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Hitachi",
+      "ecu": "BED501",
+      "mcu": "R7F701202",
+      "raw": "Car Hitachi BED501 R7F701202"
+    },
+    {
+      "category": "Agri",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17CV52",
+      "mcu": "TC1797",
+      "raw": "Agri Bosch EDC17CV52 TC1797"
+    },
+    {
+      "category": "Moto",
+      "ecu_brand": "Marelli",
+      "ecu": "11MP",
+      "mcu": "TC277",
+      "raw": "Moto Marelli 11MP TC277"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MED17.9.3",
+      "mcu": "TC1793",
+      "raw": "Car Bosch MED17.9.3 TC1793"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MED9.1",
+      "mcu": "MPC562",
+      "raw": "Car Bosch MED9.1 MPC562"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MED9.1",
+      "mcu": "MPC562/4",
+      "raw": "Car Bosch MED9.1 MPC562/4"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MED9.1.x",
+      "mcu": "MPC564",
+      "raw": "Car Bosch MED9.1.x MPC564"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "ME17.8.31",
+      "mcu": "TC1797",
+      "raw": "Car Bosch ME17.8.31 TC1797"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MED17.7.5",
+      "mcu": "TC1793",
+      "raw": "Car Bosch MED17.7.5 TC1793"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MG1CP002",
+      "mcu": "SPC5777M",
+      "raw": "Car Bosch MG1CP002 SPC5777M"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "ZF",
+      "ecu": "ALx51",
+      "mcu": "SH72549",
+      "raw": "Car ZF ALx51 SH72549"
+    },
+    {
+      "category": "Trucks",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17CV52",
+      "mcu": "TC1797",
+      "raw": "Trucks Bosch EDC17CV52 TC1797"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "DQ380",
+      "mcu": "SH72549",
+      "raw": "Car Bosch DQ380 SH72549"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "DQ381",
+      "mcu": "SH72549",
+      "raw": "Car Bosch DQ381 SH72549"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "DQ500 (MQB)",
+      "mcu": "SH72549",
+      "raw": "Car Bosch DQ500 (MQB) SH72549"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC15P+",
+      "mcu": "C167 (29F400)",
+      "raw": "Car Bosch EDC15P+ C167 (29F400)"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC15VM+",
+      "mcu": "C167 (29F400)",
+      "raw": "Car Bosch EDC15VM+ C167 (29F400)"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC15VM+",
+      "mcu": "C167 (29F800)",
+      "raw": "Car Bosch EDC15VM+ C167 (29F800)"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC16C4",
+      "mcu": "MPC556",
+      "raw": "Car Bosch EDC16C4 MPC556"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC16CP34",
+      "mcu": "MPC564",
+      "raw": "Car Bosch EDC16CP34 MPC564"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC16U1",
+      "mcu": "MPC556",
+      "raw": "Car Bosch EDC16U1 MPC556"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC16U31",
+      "mcu": "MPC564",
+      "raw": "Car Bosch EDC16U31 MPC564"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC16U34",
+      "mcu": "MPC562",
+      "raw": "Car Bosch EDC16U34 MPC562"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17C46",
+      "mcu": "TC1767",
+      "raw": "Car Bosch EDC17C46 TC1767"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17C54",
+      "mcu": "TC1797",
+      "raw": "Car Bosch EDC17C54 TC1797"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17C64",
+      "mcu": "TC1797",
+      "raw": "Car Bosch EDC17C64 TC1797"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17C74",
+      "mcu": "TC1793",
+      "raw": "Car Bosch EDC17C74 TC1793"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17CP04",
+      "mcu": "TC1796",
+      "raw": "Car Bosch EDC17CP04 TC1796"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17CP14",
+      "mcu": "TC1796",
+      "raw": "Car Bosch EDC17CP14 TC1796"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17CP20",
+      "mcu": "TC1796",
+      "raw": "Car Bosch EDC17CP20 TC1796"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17CP24",
+      "mcu": "TC1796",
+      "raw": "Car Bosch EDC17CP24 TC1796"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17CP44",
+      "mcu": "TC1797",
+      "raw": "Car Bosch EDC17CP44 TC1797"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17CP54",
+      "mcu": "TC1793",
+      "raw": "Car Bosch EDC17CP54 TC1793"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17CP74",
+      "mcu": "TC1793",
+      "raw": "Car Bosch EDC17CP74 TC1793"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17U01",
+      "mcu": "TC1766",
+      "raw": "Car Bosch EDC17U01 TC1766"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MD1CP004",
+      "mcu": "SPC5777M",
+      "raw": "Car Bosch MD1CP004 SPC5777M"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MD1CP004",
+      "mcu": "TC298",
+      "raw": "Car Bosch MD1CP004 TC298"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MD1CP014",
+      "mcu": "TC298",
+      "raw": "Car Bosch MD1CP014 TC298"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MD1CS004",
+      "mcu": "TC298",
+      "raw": "Car Bosch MD1CS004 TC298"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MD1CS014",
+      "mcu": "TC299",
+      "raw": "Car Bosch MD1CS014 TC299"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "ME17.1.6",
+      "mcu": "TC1797",
+      "raw": "Car Bosch ME17.1.6 TC1797"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "ME7.1",
+      "mcu": "C167 (29F400)",
+      "raw": "Car Bosch ME7.1 C167 (29F400)"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "ME7.1",
+      "mcu": "C167 (29F800)",
+      "raw": "Car Bosch ME7.1 C167 (29F800)"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "ME7.1.1",
+      "mcu": "C167 (29F800)",
+      "raw": "Car Bosch ME7.1.1 C167 (29F800)"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "ME7.1.1",
+      "mcu": "ST10F275",
+      "raw": "Car Bosch ME7.1.1 ST10F275"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "ME7.5",
+      "mcu": "C167 (29F400)",
+      "raw": "Car Bosch ME7.5 C167 (29F400)"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "ME7.5",
+      "mcu": "C167 (29F800)",
+      "raw": "Car Bosch ME7.5 C167 (29F800)"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MED17.1",
+      "mcu": "TC1796",
+      "raw": "Car Bosch MED17.1 TC1796"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MED17.1.1",
+      "mcu": "TC1796",
+      "raw": "Car Bosch MED17.1.1 TC1796"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MED17.1.1",
+      "mcu": "TC1797",
+      "raw": "Car Bosch MED17.1.1 TC1797"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MED17.1.10",
+      "mcu": "TC1793",
+      "raw": "Car Bosch MED17.1.10 TC1793"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MED17.1.21",
+      "mcu": "TC1793",
+      "raw": "Car Bosch MED17.1.21 TC1793"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MED17.1.27",
+      "mcu": "TC1793",
+      "raw": "Car Bosch MED17.1.27 TC1793"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MED17.1.6",
+      "mcu": "TC1797",
+      "raw": "Car Bosch MED17.1.6 TC1797"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MED17.1.61",
+      "mcu": "TC1793",
+      "raw": "Car Bosch MED17.1.61 TC1793"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MED17.1.62",
+      "mcu": "TC1793",
+      "raw": "Car Bosch MED17.1.62 TC1793"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MED17.5",
+      "mcu": "TC1766",
+      "raw": "Car Bosch MED17.5 TC1766"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MED17.5.1",
+      "mcu": "TC1796",
+      "raw": "Car Bosch MED17.5.1 TC1796"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MED17.5.2",
+      "mcu": "TC1767",
+      "raw": "Car Bosch MED17.5.2 TC1767"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MED17.5.20",
+      "mcu": "TC1766",
+      "raw": "Car Bosch MED17.5.20 TC1766"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MED17.5.21",
+      "mcu": "TC1782",
+      "raw": "Car Bosch MED17.5.21 TC1782"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MED17.5.25",
+      "mcu": "TC1782",
+      "raw": "Car Bosch MED17.5.25 TC1782"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MED17.5.5",
+      "mcu": "TC1766",
+      "raw": "Car Bosch MED17.5.5 TC1766"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MED17.5.5",
+      "mcu": "TC1767",
+      "raw": "Car Bosch MED17.5.5 TC1767"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MED9.1.2",
+      "mcu": "MPC564",
+      "raw": "Car Bosch MED9.1.2 MPC564"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MED9.5.10",
+      "mcu": "MPC562",
+      "raw": "Car Bosch MED9.5.10 MPC562"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MG1CS001",
+      "mcu": "SPC5777M",
+      "raw": "Car Bosch MG1CS001 SPC5777M"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MG1CS002",
+      "mcu": "SPC5777M",
+      "raw": "Car Bosch MG1CS002 SPC5777M"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MG1CS002",
+      "mcu": "TC298",
+      "raw": "Car Bosch MG1CS002 TC298"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MG1CS008",
+      "mcu": "SPC5777M",
+      "raw": "Car Bosch MG1CS008 SPC5777M"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MG1CS008",
+      "mcu": "TC298",
+      "raw": "Car Bosch MG1CS008 TC298"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MG1CS011",
+      "mcu": "SPC5777M",
+      "raw": "Car Bosch MG1CS011 SPC5777M"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MG1CS011",
+      "mcu": "TC298",
+      "raw": "Car Bosch MG1CS011 TC298"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MG1CS031",
+      "mcu": "TC298",
+      "raw": "Car Bosch MG1CS031 TC298"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MG1CS031",
+      "mcu": "TC299",
+      "raw": "Car Bosch MG1CS031 TC299"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MG1CS111",
+      "mcu": "SPC5777M",
+      "raw": "Car Bosch MG1CS111 SPC5777M"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MG1CS111",
+      "mcu": "TC298",
+      "raw": "Car Bosch MG1CS111 TC298"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MG1CS163",
+      "mcu": "TC298",
+      "raw": "Car Bosch MG1CS163 TC298"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "ASG1",
+      "mcu": "TC297",
+      "raw": "Car Continental ASG1 TC297"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "DL800",
+      "mcu": "TC1766",
+      "raw": "Car Continental DL800 TC1766"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "DQ500",
+      "mcu": "TC1766",
+      "raw": "Car Continental DQ500 TC1766"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "Simos10.11",
+      "mcu": "TC1766",
+      "raw": "Car Continental Simos10.11 TC1766"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "Simos10.20",
+      "mcu": "TC1766",
+      "raw": "Car Continental Simos10.20 TC1766"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "Simos10.22",
+      "mcu": "TC1767",
+      "raw": "Car Continental Simos10.22 TC1767"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "Simos10.x",
+      "mcu": "TC176x",
+      "raw": "Car Continental Simos10.x TC176x"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "Simos12.1",
+      "mcu": "TC1797",
+      "raw": "Car Continental Simos12.1 TC1797"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "Simos12.2",
+      "mcu": "TC1797",
+      "raw": "Car Continental Simos12.2 TC1797"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "Simos16.11",
+      "mcu": "TC1791",
+      "raw": "Car Continental Simos16.11 TC1791"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "Simos16.21",
+      "mcu": "TC1791",
+      "raw": "Car Continental Simos16.21 TC1791"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "Simos18.1",
+      "mcu": "TC1791",
+      "raw": "Car Continental Simos18.1 TC1791"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "Simos18.10",
+      "mcu": "TC1791",
+      "raw": "Car Continental Simos18.10 TC1791"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "Simos18.2",
+      "mcu": "TC1791",
+      "raw": "Car Continental Simos18.2 TC1791"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "Simos18.3",
+      "mcu": "TC1791",
+      "raw": "Car Continental Simos18.3 TC1791"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "Simos18.4",
+      "mcu": "TC1791",
+      "raw": "Car Continental Simos18.4 TC1791"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "Simos18.5",
+      "mcu": "TC1791",
+      "raw": "Car Continental Simos18.5 TC1791"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "Simos18.6",
+      "mcu": "TC1791",
+      "raw": "Car Continental Simos18.6 TC1791"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "Simos19.2",
+      "mcu": "TC297",
+      "raw": "Car Continental Simos19.2 TC297"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "Simos19.3",
+      "mcu": "TC297",
+      "raw": "Car Continental Simos19.3 TC297"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "Simos19.6",
+      "mcu": "TC297",
+      "raw": "Car Continental Simos19.6 TC297"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "Simos19.7",
+      "mcu": "TC297",
+      "raw": "Car Continental Simos19.7 TC297"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "Simos19.8",
+      "mcu": "TC297",
+      "raw": "Car Continental Simos19.8 TC297"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "Simos8.10",
+      "mcu": "TC1796",
+      "raw": "Car Continental Simos8.10 TC1796"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "Simos8.2",
+      "mcu": "TC1796",
+      "raw": "Car Continental Simos8.2 TC1796"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "Simos8.3",
+      "mcu": "TC1796",
+      "raw": "Car Continental Simos8.3 TC1796"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "Simos8.4",
+      "mcu": "TC1796",
+      "raw": "Car Continental Simos8.4 TC1796"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "Simos8.5",
+      "mcu": "TC1796",
+      "raw": "Car Continental Simos8.5 TC1796"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Delphi",
+      "ecu": "DCM6.2V",
+      "mcu": "MPC5674F",
+      "raw": "Car Delphi DCM6.2V MPC5674F"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Siemens",
+      "ecu": "PCR2.1",
+      "mcu": "TC1796",
+      "raw": "Car Siemens PCR2.1 TC1796"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Siemens",
+      "ecu": "PPD1.x",
+      "mcu": "MPC561",
+      "raw": "Car Siemens PPD1.x MPC561"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Siemens",
+      "ecu": "Simos6.2",
+      "mcu": "MPC561",
+      "raw": "Car Siemens Simos6.2 MPC561"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Siemens",
+      "ecu": "Simos6.3",
+      "mcu": "MPC561",
+      "raw": "Car Siemens Simos6.3 MPC561"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Temic",
+      "ecu": "DL382",
+      "mcu": "TC1784",
+      "raw": "Car Temic DL382 TC1784"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Temic",
+      "ecu": "DL501",
+      "mcu": "TC1766",
+      "raw": "Car Temic DL501 TC1766"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Temic",
+      "ecu": "DL501",
+      "mcu": "TC1784",
+      "raw": "Car Temic DL501 TC1784"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Temic",
+      "ecu": "DQ200",
+      "mcu": "TC1766",
+      "raw": "Car Temic DQ200 TC1766"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Temic",
+      "ecu": "DQ200 (MQB)",
+      "mcu": "TC1766",
+      "raw": "Car Temic DQ200 (MQB) TC1766"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Temic",
+      "ecu": "DQ200G2",
+      "mcu": "TC1766",
+      "raw": "Car Temic DQ200G2 TC1766"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Temic",
+      "ecu": "DQ250 (MQB)",
+      "mcu": "TC1766",
+      "raw": "Car Temic DQ250 (MQB) TC1766"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Temic",
+      "ecu": "DQ250E",
+      "mcu": "TC1766",
+      "raw": "Car Temic DQ250E TC1766"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Temic",
+      "ecu": "DQ250F",
+      "mcu": "TC1766",
+      "raw": "Car Temic DQ250F TC1766"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Temic",
+      "ecu": "DQ400E",
+      "mcu": "TC1784",
+      "raw": "Car Temic DQ400E TC1784"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "ZF",
+      "ecu": "ALx52",
+      "mcu": "SH72569",
+      "raw": "Car ZF ALx52 SH72569"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "ZF",
+      "ecu": "ALx52 Gen2",
+      "mcu": "SH72569",
+      "raw": "Car ZF ALx52 Gen2 SH72569"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MD1CS089",
+      "mcu": "TC299",
+      "raw": "Car Bosch MD1CS089 TC299"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MED17.7.1",
+      "mcu": "TC1797",
+      "raw": "Car Bosch MED17.7.1 TC1797"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MED17.7.3",
+      "mcu": "TC1797",
+      "raw": "Car Bosch MED17.7.3 TC1797"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MG1UA008",
+      "mcu": "SPC574",
+      "raw": "Car Bosch MG1UA008 SPC574"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MG1UD008",
+      "mcu": "TC277",
+      "raw": "Car Bosch MG1UD008 TC277"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MG1US008",
+      "mcu": "TC277",
+      "raw": "Car Bosch MG1US008 TC277"
+    },
+    {
+      "category": "Moto",
+      "ecu_brand": "Bosch",
+      "ecu": "ME17.8.42",
+      "mcu": "TC1762",
+      "raw": "Moto Bosch ME17.8.42 TC1762"
+    },
+    {
+      "category": "Moto",
+      "ecu_brand": "Bosch",
+      "ecu": "MG1CA094",
+      "mcu": "SPC572L64",
+      "raw": "Moto Bosch MG1CA094 SPC572L64"
+    },
+    {
+      "category": "Atv",
+      "ecu_brand": "Delphi",
+      "ecu": "MT05.2",
+      "mcu": "XC164",
+      "raw": "Atv Delphi MT05.2 XC164"
+    },
+    {
+      "category": "Moto",
+      "ecu_brand": "Bosch",
+      "ecu": "MSE6.0",
+      "mcu": "SPC563M64",
+      "raw": "Moto Bosch MSE6.0 SPC563M64"
+    },
+    {
+      "category": "Moto",
+      "ecu_brand": "Bosch",
+      "ecu": "US6.0",
+      "mcu": "SPC563M64",
+      "raw": "Moto Bosch US6.0 SPC563M64"
+    },
+    {
+      "category": "Moto",
+      "ecu_brand": "Delphi",
+      "ecu": "MT05",
+      "mcu": "XC164",
+      "raw": "Moto Delphi MT05 XC164"
+    },
+    {
+      "category": "Moto",
+      "ecu_brand": "Delphi",
+      "ecu": "MT05.2",
+      "mcu": "XC164",
+      "raw": "Moto Delphi MT05.2 XC164"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "ZF",
+      "ecu": "AL450",
+      "mcu": "SH72549",
+      "raw": "Car ZF AL450 SH72549"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC15C4",
+      "mcu": "C167",
+      "raw": "Car Bosch EDC15C4 C167"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC15M",
+      "mcu": "C167",
+      "raw": "Car Bosch EDC15M C167"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC16C35",
+      "mcu": "MPC562",
+      "raw": "Car Bosch EDC16C35 MPC562"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC16C35",
+      "mcu": "MPC564",
+      "raw": "Car Bosch EDC16C35 MPC564"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC16CP35",
+      "mcu": "MPC562",
+      "raw": "Car Bosch EDC16CP35 MPC562"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC16CP35",
+      "mcu": "MPC564",
+      "raw": "Car Bosch EDC16CP35 MPC564"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17C06",
+      "mcu": "TC1766",
+      "raw": "Car Bosch EDC17C06 TC1766"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17C41",
+      "mcu": "TC1797",
+      "raw": "Car Bosch EDC17C41 TC1797"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17C50",
+      "mcu": "TC1797",
+      "raw": "Car Bosch EDC17C50 TC1797"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17C56",
+      "mcu": "TC1797",
+      "raw": "Car Bosch EDC17C56 TC1797"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17C76",
+      "mcu": "TC1793",
+      "raw": "Car Bosch EDC17C76 TC1793"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17CP09",
+      "mcu": "TC1796",
+      "raw": "Car Bosch EDC17CP09 TC1796"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17CP49",
+      "mcu": "TC1797",
+      "raw": "Car Bosch EDC17CP49 TC1797"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MD1CS001",
+      "mcu": "SPC5777M",
+      "raw": "Car Bosch MD1CS001 SPC5777M"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MD1CS001",
+      "mcu": "TC298",
+      "raw": "Car Bosch MD1CS001 TC298"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "ME17.2.1",
+      "mcu": "TC1796",
+      "raw": "Car Bosch ME17.2.1 TC1796"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "ME7.2",
+      "mcu": "C167 (29F400)",
+      "raw": "Car Bosch ME7.2 C167 (29F400)"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "ME9.2",
+      "mcu": "MPC555",
+      "raw": "Car Bosch ME9.2 MPC555"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MED9.2.1",
+      "mcu": "MPC555",
+      "raw": "Car Bosch MED9.2.1 MPC555"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MEV17.2.1",
+      "mcu": "TC1796",
+      "raw": "Car Bosch MEV17.2.1 TC1796"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MEVD17.2",
+      "mcu": "TC1797",
+      "raw": "Car Bosch MEVD17.2 TC1797"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MEVD17.2.3",
+      "mcu": "TC1793",
+      "raw": "Car Bosch MEVD17.2.3 TC1793"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MEVD17.2.4",
+      "mcu": "TC1797",
+      "raw": "Car Bosch MEVD17.2.4 TC1797"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MEVD17.2.5",
+      "mcu": "TC1797",
+      "raw": "Car Bosch MEVD17.2.5 TC1797"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MEVD17.2.9",
+      "mcu": "TC1797",
+      "raw": "Car Bosch MEVD17.2.9 TC1797"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MEVD17.2.H",
+      "mcu": "TC1797",
+      "raw": "Car Bosch MEVD17.2.H TC1797"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Siemens",
+      "ecu": "MS43",
+      "mcu": "C167 (29F400)",
+      "raw": "Car Siemens MS43 C167 (29F400)"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Siemens",
+      "ecu": "MS45",
+      "mcu": "MPC555",
+      "raw": "Car Siemens MS45 MPC555"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Siemens",
+      "ecu": "MSD87",
+      "mcu": "TC1796",
+      "raw": "Car Siemens MSD87 TC1796"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Siemens",
+      "ecu": "MSS52",
+      "mcu": "",
+      "raw": "Car Siemens MSS52"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Siemens",
+      "ecu": "MSS54",
+      "mcu": "",
+      "raw": "Car Siemens MSS54"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Siemens",
+      "ecu": "MSS54HP",
+      "mcu": "",
+      "raw": "Car Siemens MSS54HP"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Siemens",
+      "ecu": "MSS60",
+      "mcu": "MPC563",
+      "raw": "Car Siemens MSS60 MPC563"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Siemens",
+      "ecu": "MSS65",
+      "mcu": "MPC563",
+      "raw": "Car Siemens MSS65 MPC563"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Siemens",
+      "ecu": "MSS70",
+      "mcu": "MPC563",
+      "raw": "Car Siemens MSS70 MPC563"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Siemens",
+      "ecu": "MSV70",
+      "mcu": "MPC563",
+      "raw": "Car Siemens MSV70 MPC563"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Siemens",
+      "ecu": "MSV80",
+      "mcu": "TC1796",
+      "raw": "Car Siemens MSV80 TC1796"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Siemens",
+      "ecu": "MSV90",
+      "mcu": "TC1796",
+      "raw": "Car Siemens MSV90 TC1796"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Temic",
+      "ecu": "DKG436 Gen1",
+      "mcu": "TC1766",
+      "raw": "Car Temic DKG436 Gen1 TC1766"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Temic",
+      "ecu": "DKG436 Gen2",
+      "mcu": "TC1784",
+      "raw": "Car Temic DKG436 Gen2 TC1784"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "ZF",
+      "ecu": "8HP75H",
+      "mcu": "SH72569",
+      "raw": "Car ZF 8HP75H SH72569"
+    },
+    {
+      "category": "Moto",
+      "ecu_brand": "Bosch",
+      "ecu": "ME17.2 - BMSX",
+      "mcu": "TC1797",
+      "raw": "Moto Bosch ME17.2 - BMSX TC1797"
+    },
+    {
+      "category": "Moto",
+      "ecu_brand": "Bosch",
+      "ecu": "ME17.2.4 - BMSMP8",
+      "mcu": "TC1793",
+      "raw": "Moto Bosch ME17.2.4 - BMSMP8 TC1793"
+    },
+    {
+      "category": "Moto",
+      "ecu_brand": "Bosch",
+      "ecu": "ME9.2.0 - BMSKP7",
+      "mcu": "MPC562/4",
+      "raw": "Moto Bosch ME9.2.0 - BMSKP7 MPC562/4"
+    },
+    {
+      "category": "Moto",
+      "ecu_brand": "Bosch",
+      "ecu": "ME9.2.0 - BMSKP8",
+      "mcu": "MPC562/4",
+      "raw": "Moto Bosch ME9.2.0 - BMSKP8 MPC562/4"
+    },
+    {
+      "category": "Agri",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17C87",
+      "mcu": "TC1793",
+      "raw": "Agri Bosch EDC17C87 TC1793"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MED17.810.1",
+      "mcu": "TC1782",
+      "raw": "Car Bosch MED17.810.1 TC1782"
+    },
+    {
+      "category": "Agri",
+      "ecu_brand": "Bosch",
+      "ecu": "MD1CE101",
+      "mcu": "TC299",
+      "raw": "Agri Bosch MD1CE101 TC299"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MED17.1.12",
+      "mcu": "TC1793",
+      "raw": "Car Bosch MED17.1.12 TC1793"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Delco",
+      "ecu": "E39",
+      "mcu": "MPC5566",
+      "raw": "Car Delco E39 MPC5566"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Delco",
+      "ecu": "E39A",
+      "mcu": "MPC5566",
+      "raw": "Car Delco E39A MPC5566"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Delco",
+      "ecu": "E67",
+      "mcu": "MPC565",
+      "raw": "Car Delco E67 MPC565"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Delco",
+      "ecu": "E78",
+      "mcu": "MPC5566",
+      "raw": "Car Delco E78 MPC5566"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Delco",
+      "ecu": "E80",
+      "mcu": "MPC5676R",
+      "raw": "Car Delco E80 MPC5676R"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Delco",
+      "ecu": "E82",
+      "mcu": "MPC5676R",
+      "raw": "Car Delco E82 MPC5676R"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Delco",
+      "ecu": "E83",
+      "mcu": "MPC5565",
+      "raw": "Car Delco E83 MPC5565"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Delco",
+      "ecu": "E98",
+      "mcu": "MPC5674F",
+      "raw": "Car Delco E98 MPC5674F"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Delco",
+      "ecu": "T87",
+      "mcu": "SPC564A80",
+      "raw": "Car Delco T87 SPC564A80"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Delco",
+      "ecu": "T87A",
+      "mcu": "SPC564A80",
+      "raw": "Car Delco T87A SPC564A80"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "ME7.6.3",
+      "mcu": "ST10F276",
+      "raw": "Car Bosch ME7.6.3 ST10F276"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "ME9.6.1",
+      "mcu": "MPC562",
+      "raw": "Car Bosch ME9.6.1 MPC562"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "T93",
+      "mcu": "SPC58E",
+      "raw": "Car Bosch T93 SPC58E"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Delco",
+      "ecu": "E38",
+      "mcu": "MPC561",
+      "raw": "Car Delco E38 MPC561"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Delco",
+      "ecu": "E81",
+      "mcu": "MPC5676R",
+      "raw": "Car Delco E81 MPC5676R"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Delco",
+      "ecu": "E92",
+      "mcu": "MPC5674F",
+      "raw": "Car Delco E92 MPC5674F"
+    },
+    {
+      "category": "Atv",
+      "ecu_brand": "Bosch",
+      "ecu": "ME17.8.5",
+      "mcu": "TC1762",
+      "raw": "Atv Bosch ME17.8.5 TC1762"
+    },
+    {
+      "category": "Atv",
+      "ecu_brand": "Bosch",
+      "ecu": "MG1CA920",
+      "mcu": "SPC58N",
+      "raw": "Atv Bosch MG1CA920 SPC58N"
+    },
+    {
+      "category": "Agri",
+      "ecu_brand": "Bosch",
+      "ecu": "MD1CS069",
+      "mcu": "TC299",
+      "raw": "Agri Bosch MD1CS069 TC299"
+    },
+    {
+      "category": "Agri",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17C49",
+      "mcu": "TC1797",
+      "raw": "Agri Bosch EDC17C49 TC1797"
+    },
+    {
+      "category": "Agri",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17CV56",
+      "mcu": "TC1767",
+      "raw": "Agri Bosch EDC17CV56 TC1767"
+    },
+    {
+      "category": "Moto",
+      "ecu_brand": "Bosch",
+      "ecu": "ME17.8.10",
+      "mcu": "TC1728",
+      "raw": "Moto Bosch ME17.8.10 TC1728"
+    },
+    {
+      "category": "Atv",
+      "ecu_brand": "Bosch",
+      "ecu": "ME17.8.10",
+      "mcu": "TC1728",
+      "raw": "Atv Bosch ME17.8.10 TC1728"
+    },
+    {
+      "category": "Atv",
+      "ecu_brand": "Bosch",
+      "ecu": "MG1UA008",
+      "mcu": "SPC574",
+      "raw": "Atv Bosch MG1UA008 SPC574"
+    },
+    {
+      "category": "Atv",
+      "ecu_brand": "Bosch",
+      "ecu": "MSE6.0",
+      "mcu": "SPC563M64",
+      "raw": "Atv Bosch MSE6.0 SPC563M64"
+    },
+    {
+      "category": "Atv",
+      "ecu_brand": "Bosch",
+      "ecu": "MSE8.0",
+      "mcu": "SPC572L64",
+      "raw": "Atv Bosch MSE8.0 SPC572L64"
+    },
+    {
+      "category": "Atv",
+      "ecu_brand": "Bosch",
+      "ecu": "US6.0",
+      "mcu": "SPC563M64",
+      "raw": "Atv Bosch US6.0 SPC563M64"
+    },
+    {
+      "category": "Atv",
+      "ecu_brand": "Delphi",
+      "ecu": "MT05",
+      "mcu": "XC164",
+      "raw": "Atv Delphi MT05 XC164"
+    },
+    {
+      "category": "Atv",
+      "ecu_brand": "Delphi",
+      "ecu": "MT05.3",
+      "mcu": "SPC5634",
+      "raw": "Atv Delphi MT05.3 SPC5634"
+    },
+    {
+      "category": "Agri",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17CV44",
+      "mcu": "TC1767",
+      "raw": "Agri Bosch EDC17CV44 TC1767"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17C81",
+      "mcu": "TC1782",
+      "raw": "Car Bosch EDC17C81 TC1782"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "ME17.U.6",
+      "mcu": "TC1767",
+      "raw": "Car Bosch ME17.U.6 TC1767"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC16C37",
+      "mcu": "MPC564",
+      "raw": "Car Bosch EDC16C37 MPC564"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC16C39",
+      "mcu": "MPC562",
+      "raw": "Car Bosch EDC16C39 MPC562"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17C19",
+      "mcu": "TC1792",
+      "raw": "Car Bosch EDC17C19 TC1792"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17C59",
+      "mcu": "TC1767",
+      "raw": "Car Bosch EDC17C59 TC1767"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17CP18",
+      "mcu": "TC1796",
+      "raw": "Car Bosch EDC17CP18 TC1796"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17CP47",
+      "mcu": "TC1797",
+      "raw": "Car Bosch EDC17CP47 TC1797"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MED9.6.1",
+      "mcu": "MPC562",
+      "raw": "Car Bosch MED9.6.1 MPC562"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Delco",
+      "ecu": "E84",
+      "mcu": "MPC5676R",
+      "raw": "Car Delco E84 MPC5676R"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Delco",
+      "ecu": "E87",
+      "mcu": "MPC5565",
+      "raw": "Car Delco E87 MPC5565"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Delphi",
+      "ecu": "DCM3.7AP",
+      "mcu": "SH72513",
+      "raw": "Car Delphi DCM3.7AP SH72513"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Siemens",
+      "ecu": "SIMTEC76",
+      "mcu": "C167 (29F800)",
+      "raw": "Car Siemens SIMTEC76 C167 (29F800)"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC15C5",
+      "mcu": "C167 (29F400)",
+      "raw": "Car Bosch EDC15C5 C167 (29F400)"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC16C2",
+      "mcu": "MPC556",
+      "raw": "Car Bosch EDC16C2 MPC556"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC16CP31",
+      "mcu": "MPC564",
+      "raw": "Car Bosch EDC16CP31 MPC564"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC16U31",
+      "mcu": "MPC562",
+      "raw": "Car Bosch EDC16U31 MPC562"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "ME2.8",
+      "mcu": "C167",
+      "raw": "Car Bosch ME2.8 C167"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "ME2.8.1",
+      "mcu": "C167",
+      "raw": "Car Bosch ME2.8.1 C167"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "GPEC2",
+      "mcu": "MPC5566",
+      "raw": "Car Continental GPEC2 MPC5566"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "GPEC2A",
+      "mcu": "MPC5674F",
+      "raw": "Car Continental GPEC2A MPC5674F"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "GPEC3",
+      "mcu": "MPC5674F",
+      "raw": "Car Continental GPEC3 MPC5674F"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Motorola",
+      "ecu": "NGC4",
+      "mcu": "MPC5554",
+      "raw": "Car Motorola NGC4 MPC5554"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Motorola",
+      "ecu": "NGC4A",
+      "mcu": "MPC5554",
+      "raw": "Car Motorola NGC4A MPC5554"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "ZF",
+      "ecu": "8HP45-845RE",
+      "mcu": "SH7254x",
+      "raw": "Car ZF 8HP45-845RE SH7254x"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "ZF",
+      "ecu": "8HP70",
+      "mcu": "SH72549",
+      "raw": "Car ZF 8HP70 SH72549"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "ZF",
+      "ecu": "8HP70",
+      "mcu": "SH7254x",
+      "raw": "Car ZF 8HP70 SH7254x"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC15C2",
+      "mcu": "C167",
+      "raw": "Car Bosch EDC15C2 C167"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC16C3",
+      "mcu": "MPC556",
+      "raw": "Car Bosch EDC16C3 MPC556"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC16C34",
+      "mcu": "MPC562",
+      "raw": "Car Bosch EDC16C34 MPC562"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC16CP39",
+      "mcu": "MPC564",
+      "raw": "Car Bosch EDC16CP39 MPC564"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17C10",
+      "mcu": "TC1796",
+      "raw": "Car Bosch EDC17C10 TC1796"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17C10",
+      "mcu": "TC1797",
+      "raw": "Car Bosch EDC17C10 TC1797"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17C60",
+      "mcu": "TC1793",
+      "raw": "Car Bosch EDC17C60 TC1793"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17CP11",
+      "mcu": "TC1796",
+      "raw": "Car Bosch EDC17CP11 TC1796"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17CP42",
+      "mcu": "TC1797",
+      "raw": "Car Bosch EDC17CP42 TC1797"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17CP52",
+      "mcu": "TC1797",
+      "raw": "Car Bosch EDC17CP52 TC1797"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MD1CS003",
+      "mcu": "TC298",
+      "raw": "Car Bosch MD1CS003 TC298"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "ME17.9.52",
+      "mcu": "TC1782",
+      "raw": "Car Bosch ME17.9.52 TC1782"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "ME17.9.53",
+      "mcu": "TC1782",
+      "raw": "Car Bosch ME17.9.53 TC1782"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "ME7.4.4",
+      "mcu": "C167",
+      "raw": "Car Bosch ME7.4.4 C167"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "ME7.4.5",
+      "mcu": "ST10F275",
+      "raw": "Car Bosch ME7.4.5 ST10F275"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "ME7.4.7",
+      "mcu": "C167 (29F800)",
+      "raw": "Car Bosch ME7.4.7 C167 (29F800)"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MED17.4",
+      "mcu": "TC1766",
+      "raw": "Car Bosch MED17.4 TC1766"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MED17.4",
+      "mcu": "TC1796",
+      "raw": "Car Bosch MED17.4 TC1796"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MED17.4.2",
+      "mcu": "TC1767",
+      "raw": "Car Bosch MED17.4.2 TC1767"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MED17.4.4",
+      "mcu": "TC1793",
+      "raw": "Car Bosch MED17.4.4 TC1793"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MEV17.4",
+      "mcu": "TC1766",
+      "raw": "Car Bosch MEV17.4 TC1766"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MEV17.4.2",
+      "mcu": "TC1767",
+      "raw": "Car Bosch MEV17.4.2 TC1767"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MEVD17.4.2",
+      "mcu": "TC1797",
+      "raw": "Car Bosch MEVD17.4.2 TC1797"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MEVD17.4.4",
+      "mcu": "TC1793",
+      "raw": "Car Bosch MEVD17.4.4 TC1793"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MG1CS032",
+      "mcu": "SPC58N",
+      "raw": "Car Bosch MG1CS032 SPC58N"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MG1CS042",
+      "mcu": "TC298",
+      "raw": "Car Bosch MG1CS042 TC298"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "SID208",
+      "mcu": "TC1797",
+      "raw": "Car Continental SID208 TC1797"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "SID807evo",
+      "mcu": "TC1797",
+      "raw": "Car Continental SID807evo TC1797"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "V56.12",
+      "mcu": "TC277",
+      "raw": "Car Continental V56.12 TC277"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "VD56.1",
+      "mcu": "TC297",
+      "raw": "Car Continental VD56.1 TC297"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Delphi",
+      "ecu": "DCM3.4(+)",
+      "mcu": "SH7058/SH7059",
+      "raw": "Car Delphi DCM3.4(+) SH7058/SH7059"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Delphi",
+      "ecu": "DCM3.5",
+      "mcu": "MPC5566",
+      "raw": "Car Delphi DCM3.5 MPC5566"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Delphi",
+      "ecu": "DCM6.2A",
+      "mcu": "MPC5674F",
+      "raw": "Car Delphi DCM6.2A MPC5674F"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Delphi",
+      "ecu": "DCM6.2C",
+      "mcu": "MPC5674F",
+      "raw": "Car Delphi DCM6.2C MPC5674F"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Delphi",
+      "ecu": "DCM7.1A",
+      "mcu": "TC297",
+      "raw": "Car Delphi DCM7.1A TC297"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Delphi",
+      "ecu": "DCM7.1B",
+      "mcu": "TC297",
+      "raw": "Car Delphi DCM7.1B TC297"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "EVPT",
+      "ecu": "VCU3000",
+      "mcu": "TC234",
+      "raw": "Car EVPT VCU3000 TC234"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Sagem",
+      "ecu": "S2000",
+      "mcu": "C167",
+      "raw": "Car Sagem S2000 C167"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Siemens",
+      "ecu": "SID201",
+      "mcu": "MPC563",
+      "raw": "Car Siemens SID201 MPC563"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Siemens",
+      "ecu": "SID803",
+      "mcu": "MPC555",
+      "raw": "Car Siemens SID803 MPC555"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Siemens",
+      "ecu": "SID803A",
+      "mcu": "MPC562",
+      "raw": "Car Siemens SID803A MPC562"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Siemens",
+      "ecu": "SID806",
+      "mcu": "C167",
+      "raw": "Car Siemens SID806 C167"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Siemens",
+      "ecu": "SID807",
+      "mcu": "TC1796",
+      "raw": "Car Siemens SID807 TC1796"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Valeo",
+      "ecu": "J34P",
+      "mcu": "ST10F273",
+      "raw": "Car Valeo J34P ST10F273"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Valeo",
+      "ecu": "V46.11",
+      "mcu": "SH72544",
+      "raw": "Car Valeo V46.11 SH72544"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Valeo",
+      "ecu": "V46.12",
+      "mcu": "SH72544",
+      "raw": "Car Valeo V46.12 SH72544"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Valeo",
+      "ecu": "V46.13",
+      "mcu": "SH72544",
+      "raw": "Car Valeo V46.13 SH72544"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Valeo",
+      "ecu": "V46.21",
+      "mcu": "SH72544",
+      "raw": "Car Valeo V46.21 SH72544"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Valeo",
+      "ecu": "VD46.1",
+      "mcu": "SH72546",
+      "raw": "Car Valeo VD46.1 SH72546"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Visteon",
+      "ecu": "DCU102",
+      "mcu": "ST10F276",
+      "raw": "Car Visteon DCU102 ST10F276"
+    },
+    {
+      "category": "Agri",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17CV42",
+      "mcu": "TC1797",
+      "raw": "Agri Bosch EDC17CV42 TC1797"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17C42",
+      "mcu": "TC1767",
+      "raw": "Car Bosch EDC17C42 TC1767"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17C84",
+      "mcu": "TC1782",
+      "raw": "Car Bosch EDC17C84 TC1782"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MD1CS006",
+      "mcu": "TC298",
+      "raw": "Car Bosch MD1CS006 TC298"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MD1CS016",
+      "mcu": "TC399",
+      "raw": "Car Bosch MD1CS016 TC399"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "ME17.9.20",
+      "mcu": "TC1782",
+      "raw": "Car Bosch ME17.9.20 TC1782"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "EMS3110",
+      "mcu": "TC1766",
+      "raw": "Car Continental EMS3110 TC1766"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "EMS3125",
+      "mcu": "TC1782",
+      "raw": "Car Continental EMS3125 TC1782"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "EMS3140",
+      "mcu": "TC277",
+      "raw": "Car Continental EMS3140 TC277"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "EMS3141",
+      "mcu": "TC297",
+      "raw": "Car Continental EMS3141 TC297"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "EMS3142",
+      "mcu": "TC297",
+      "raw": "Car Continental EMS3142 TC297"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "EMS3150",
+      "mcu": "TC1767",
+      "raw": "Car Continental EMS3150 TC1767"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "EMS3155",
+      "mcu": "TC1782",
+      "raw": "Car Continental EMS3155 TC1782"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "EMS3160",
+      "mcu": "TC277",
+      "raw": "Car Continental EMS3160 TC277"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "EMS3161",
+      "mcu": "TC297",
+      "raw": "Car Continental EMS3161 TC297"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "EMS3180",
+      "mcu": "TC1738",
+      "raw": "Car Continental EMS3180 TC1738"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "SID307",
+      "mcu": "TC1767",
+      "raw": "Car Continental SID307 TC1767"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "SID309 (KWP)",
+      "mcu": "TC1767",
+      "raw": "Car Continental SID309 (KWP) TC1767"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "SID310 (KWP)",
+      "mcu": "TC1791",
+      "raw": "Car Continental SID310 (KWP) TC1791"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "SID310 (UDS)",
+      "mcu": "TC1791",
+      "raw": "Car Continental SID310 (UDS) TC1791"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Delphi",
+      "ecu": "DCM1.2",
+      "mcu": "ST10F280",
+      "raw": "Car Delphi DCM1.2 ST10F280"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Delphi",
+      "ecu": "DCM3.4",
+      "mcu": "SH7059",
+      "raw": "Car Delphi DCM3.4 SH7059"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Hitachi",
+      "ecu": "BEM542",
+      "mcu": "R7F701xxx",
+      "raw": "Car Hitachi BEM542 R7F701xxx"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Hitachi",
+      "ecu": "BEM54C",
+      "mcu": "R7F701xxx",
+      "raw": "Car Hitachi BEM54C R7F701xxx"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Sagem",
+      "ecu": "S3000",
+      "mcu": "SH705x",
+      "raw": "Car Sagem S3000 SH705x"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Siemens",
+      "ecu": "SID301",
+      "mcu": "MPC561",
+      "raw": "Car Siemens SID301 MPC561"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Siemens",
+      "ecu": "SID305/6",
+      "mcu": "TC1766",
+      "raw": "Car Siemens SID305/6 TC1766"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Valeo",
+      "ecu": "V40",
+      "mcu": "SH705x",
+      "raw": "Car Valeo V40 SH705x"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Valeo",
+      "ecu": "V42",
+      "mcu": "SH705x",
+      "raw": "Car Valeo V42 SH705x"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Valeo",
+      "ecu": "V50.1",
+      "mcu": "SH72543",
+      "raw": "Car Valeo V50.1 SH72543"
+    },
+    {
+      "category": "Agri",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17C53",
+      "mcu": "TC1767",
+      "raw": "Agri Bosch EDC17C53 TC1767"
+    },
+    {
+      "category": "Agri",
+      "ecu_brand": "Bosch",
+      "ecu": "MD1CC878",
+      "mcu": "SPC58N",
+      "raw": "Agri Bosch MD1CC878 SPC58N"
+    },
+    {
+      "category": "Agri",
+      "ecu_brand": "Bosch",
+      "ecu": "MD1CS089",
+      "mcu": "TC299",
+      "raw": "Agri Bosch MD1CS089 TC299"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "ZF",
+      "ecu": "8HP90",
+      "mcu": "SH7254x",
+      "raw": "Car ZF 8HP90 SH7254x"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "ZF",
+      "ecu": "8HP95",
+      "mcu": "SH7254x",
+      "raw": "Car ZF 8HP95 SH7254x"
+    },
+    {
+      "category": "Moto",
+      "ecu_brand": "Bosch",
+      "ecu": "ME17.9.21",
+      "mcu": "TC1724",
+      "raw": "Moto Bosch ME17.9.21 TC1724"
+    },
+    {
+      "category": "Moto",
+      "ecu_brand": "Bosch",
+      "ecu": "ME17.9.32",
+      "mcu": "TC1724",
+      "raw": "Moto Bosch ME17.9.32 TC1724"
+    },
+    {
+      "category": "Trucks",
+      "ecu_brand": "Bosch",
+      "ecu": "MG1UD008",
+      "mcu": "TC277",
+      "raw": "Trucks Bosch MG1UD008 TC277"
+    },
+    {
+      "category": "Trucks",
+      "ecu_brand": "Bosch",
+      "ecu": "MG1US008",
+      "mcu": "TC277",
+      "raw": "Trucks Bosch MG1US008 TC277"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MD1CS069",
+      "mcu": "TC299",
+      "raw": "Car Bosch MD1CS069 TC299"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "ME17.9.51",
+      "mcu": "TC1762",
+      "raw": "Car Bosch ME17.9.51 TC1762"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Denso",
+      "ecu": "4N15",
+      "mcu": "SH7058",
+      "raw": "Car Denso 4N15 SH7058"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Denso",
+      "ecu": "4N15",
+      "mcu": "SH7059",
+      "raw": "Car Denso 4N15 SH7059"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Marelli",
+      "ecu": "8GML",
+      "mcu": "SPC564A80",
+      "raw": "Car Marelli 8GML SPC564A80"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "DCU17PC01",
+      "mcu": "TC1766",
+      "raw": "Car Bosch DCU17PC01 TC1766"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "DCU17PC43",
+      "mcu": "TC1724",
+      "raw": "Car Bosch DCU17PC43 TC1724"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC16C7",
+      "mcu": "MPC555",
+      "raw": "Car Bosch EDC16C7 MPC555"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17C70",
+      "mcu": "TC1793",
+      "raw": "Car Bosch EDC17C70 TC1793"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17CP05",
+      "mcu": "TC1797",
+      "raw": "Car Bosch EDC17CP05 TC1797"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17CP65",
+      "mcu": "TC1793",
+      "raw": "Car Bosch EDC17CP65 TC1793"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MD1CP006",
+      "mcu": "TC298",
+      "raw": "Car Bosch MD1CP006 TC298"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MD1CP061",
+      "mcu": "TC298",
+      "raw": "Car Bosch MD1CP061 TC298"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MD1CP062",
+      "mcu": "TC389",
+      "raw": "Car Bosch MD1CP062 TC389"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MD1CS005",
+      "mcu": "TC298",
+      "raw": "Car Bosch MD1CS005 TC298"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MD1CS025",
+      "mcu": "TC387",
+      "raw": "Car Bosch MD1CS025 TC387"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MD1CS027",
+      "mcu": "TC387",
+      "raw": "Car Bosch MD1CS027 TC387"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "ME17.0.3",
+      "mcu": "TC1724",
+      "raw": "Car Bosch ME17.0.3 TC1724"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "ME9.0C",
+      "mcu": "MPC562",
+      "raw": "Car Bosch ME9.0C MPC562"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MED17.0",
+      "mcu": "TC1767",
+      "raw": "Car Bosch MED17.0 TC1767"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MED17.0.1",
+      "mcu": "TC1767",
+      "raw": "Car Bosch MED17.0.1 TC1767"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MED17.0.7",
+      "mcu": "TC1782",
+      "raw": "Car Bosch MED17.0.7 TC1782"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MEDG17.0",
+      "mcu": "TC1797",
+      "raw": "Car Bosch MEDG17.0 TC1797"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MG1CS015",
+      "mcu": "TC277",
+      "raw": "Car Bosch MG1CS015 TC277"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MG1CS016",
+      "mcu": "TC275",
+      "raw": "Car Bosch MG1CS016 TC275"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MG1CS017",
+      "mcu": "TC298",
+      "raw": "Car Bosch MG1CS017 TC298"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MG1CS018",
+      "mcu": "TC298",
+      "raw": "Car Bosch MG1CS018 TC298"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MG1CS019",
+      "mcu": "TC298",
+      "raw": "Car Bosch MG1CS019 TC298"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MG1CS036",
+      "mcu": "TC399",
+      "raw": "Car Bosch MG1CS036 TC399"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MG1CS040",
+      "mcu": "TC399",
+      "raw": "Car Bosch MG1CS040 TC399"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MG1CS055",
+      "mcu": "TC389",
+      "raw": "Car Bosch MG1CS055 TC389"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MG1CS060",
+      "mcu": "TC387",
+      "raw": "Car Bosch MG1CS060 TC387"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "EMS2101",
+      "mcu": "C167",
+      "raw": "Car Continental EMS2101 C167"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "EMS2102",
+      "mcu": "C167",
+      "raw": "Car Continental EMS2102 C167"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "EMS2103",
+      "mcu": "C167",
+      "raw": "Car Continental EMS2103 C167"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "EMS2106",
+      "mcu": "C167",
+      "raw": "Car Continental EMS2106 C167"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "EMS2204",
+      "mcu": "TC1738",
+      "raw": "Car Continental EMS2204 TC1738"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "EMS2205",
+      "mcu": "TC1766",
+      "raw": "Car Continental EMS2205 TC1766"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "EMS2208",
+      "mcu": "TC1767",
+      "raw": "Car Continental EMS2208 TC1767"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "EMS2211",
+      "mcu": "TC1738",
+      "raw": "Car Continental EMS2211 TC1738"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "EMS2301",
+      "mcu": "TC1724",
+      "raw": "Car Continental EMS2301 TC1724"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "EMS2302",
+      "mcu": "TC1724",
+      "raw": "Car Continental EMS2302 TC1724"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "EMS24xx",
+      "mcu": "TC1791",
+      "raw": "Car Continental EMS24xx TC1791"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "EMS2510",
+      "mcu": "TC1791",
+      "raw": "Car Continental EMS2510 TC1791"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "EMS2511",
+      "mcu": "TC1791",
+      "raw": "Car Continental EMS2511 TC1791"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "EMS2512",
+      "mcu": "TC1791",
+      "raw": "Car Continental EMS2512 TC1791"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "EMS2513",
+      "mcu": "TC1791",
+      "raw": "Car Continental EMS2513 TC1791"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "EMS2701",
+      "mcu": "TC1791",
+      "raw": "Car Continental EMS2701 TC1791"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "SID209",
+      "mcu": "TC1797",
+      "raw": "Car Continental SID209 TC1797"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "SID211",
+      "mcu": "TC1791",
+      "raw": "Car Continental SID211 TC1791"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "SID212",
+      "mcu": "TC297",
+      "raw": "Car Continental SID212 TC297"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "SID212evo",
+      "mcu": "TC297",
+      "raw": "Car Continental SID212evo TC297"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "SID213",
+      "mcu": "TC387",
+      "raw": "Car Continental SID213 TC387"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Delphi",
+      "ecu": "DCM6.1",
+      "mcu": "TC1797",
+      "raw": "Car Delphi DCM6.1 TC1797"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Siemens",
+      "ecu": "SID202",
+      "mcu": "MPC563",
+      "raw": "Car Siemens SID202 MPC563"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Siemens",
+      "ecu": "SID206",
+      "mcu": "MPC563",
+      "raw": "Car Siemens SID206 MPC563"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Siemens",
+      "ecu": "SID83A",
+      "mcu": "MPC563",
+      "raw": "Car Siemens SID83A MPC563"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Siemens",
+      "ecu": "SID83M",
+      "mcu": "MPC563",
+      "raw": "Car Siemens SID83M MPC563"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Vitesco",
+      "ecu": "EMS2910",
+      "mcu": "TC387",
+      "raw": "Car Vitesco EMS2910 TC387"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Vitesco",
+      "ecu": "EMS2916",
+      "mcu": "TC387",
+      "raw": "Car Vitesco EMS2916 TC387"
+    },
+    {
+      "category": "Trucks",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17CP05",
+      "mcu": "TC1797",
+      "raw": "Trucks Bosch EDC17CP05 TC1797"
+    },
+    {
+      "category": "Trucks",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17CP65",
+      "mcu": "TC1793",
+      "raw": "Trucks Bosch EDC17CP65 TC1793"
+    },
+    {
+      "category": "Trucks",
+      "ecu_brand": "Bosch",
+      "ecu": "MD1CP006",
+      "mcu": "TC298",
+      "raw": "Trucks Bosch MD1CP006 TC298"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MG1US708",
+      "mcu": "TC387",
+      "raw": "Car Bosch MG1US708 TC387"
+    },
+    {
+      "category": "Moto",
+      "ecu_brand": "Continental",
+      "ecu": "M3C",
+      "mcu": "MC9S12",
+      "raw": "Moto Continental M3C MC9S12"
+    },
+    {
+      "category": "Moto",
+      "ecu_brand": "Keihin",
+      "ecu": "KTKZ",
+      "mcu": "RH850",
+      "raw": "Moto Keihin KTKZ RH850"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MD1CS018",
+      "mcu": "SPC58N",
+      "raw": "Car Bosch MD1CS018 SPC58N"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MED17.8.10",
+      "mcu": "TC1782",
+      "raw": "Car Bosch MED17.8.10 TC1782"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17C57",
+      "mcu": "TC1793",
+      "raw": "Car Bosch EDC17C57 TC1793"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MD1CS012",
+      "mcu": "TC298",
+      "raw": "Car Bosch MD1CS012 TC298"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "SIM2K-240",
+      "mcu": "TC1767",
+      "raw": "Car Continental SIM2K-240 TC1767"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "SIM2K-240R",
+      "mcu": "TC1767",
+      "raw": "Car Continental SIM2K-240R TC1767"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "SIM2K-250",
+      "mcu": "TC1782",
+      "raw": "Car Continental SIM2K-250 TC1782"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "SIM2K-260",
+      "mcu": "TC1791",
+      "raw": "Car Continental SIM2K-260 TC1791"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17C53",
+      "mcu": "TC1767",
+      "raw": "Car Bosch EDC17C53 TC1767"
+    },
+    {
+      "category": "Moto",
+      "ecu_brand": "Delphi",
+      "ecu": "DCM1.2",
+      "mcu": "ST10F280",
+      "raw": "Moto Delphi DCM1.2 ST10F280"
+    },
+    {
+      "category": "Moto",
+      "ecu_brand": "Delphi",
+      "ecu": "HD1-CAN",
+      "mcu": "MC9S12",
+      "raw": "Moto Delphi HD1-CAN MC9S12"
+    },
+    {
+      "category": "Moto",
+      "ecu_brand": "Delphi",
+      "ecu": "HD2-CAN",
+      "mcu": "MC9S12",
+      "raw": "Moto Delphi HD2-CAN MC9S12"
+    },
+    {
+      "category": "Moto",
+      "ecu_brand": "Delphi",
+      "ecu": "HD3-CAN",
+      "mcu": "MC9S12",
+      "raw": "Moto Delphi HD3-CAN MC9S12"
+    },
+    {
+      "category": "Moto",
+      "ecu_brand": "Delphi",
+      "ecu": "HD3-CAN 2020",
+      "mcu": "MC9S12",
+      "raw": "Moto Delphi HD3-CAN 2020 MC9S12"
+    },
+    {
+      "category": "Moto",
+      "ecu_brand": "Delphi",
+      "ecu": "MT21M",
+      "mcu": "TC265",
+      "raw": "Moto Delphi MT21M TC265"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "SIM2K-241",
+      "mcu": "TC1767",
+      "raw": "Car Continental SIM2K-241 TC1767"
+    },
+    {
+      "category": "Trucks",
+      "ecu_brand": "Denso",
+      "ecu": "76F00xx",
+      "mcu": "76F00xx",
+      "raw": "Trucks Denso 76F00xx 76F00xx"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Delphi",
+      "ecu": "4J",
+      "mcu": "MPC561",
+      "raw": "Car Delphi 4J MPC561"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Transtron",
+      "ecu": "TTI",
+      "mcu": "SH7058",
+      "raw": "Car Transtron TTI SH7058"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Transtron",
+      "ecu": "TTI",
+      "mcu": "SH7059",
+      "raw": "Car Transtron TTI SH7059"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17C58",
+      "mcu": "TC1793",
+      "raw": "Car Bosch EDC17C58 TC1793"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17C72",
+      "mcu": "TC1782",
+      "raw": "Car Bosch EDC17C72 TC1782"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17CP06",
+      "mcu": "TC1796",
+      "raw": "Car Bosch EDC17CP06 TC1796"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17CP16",
+      "mcu": "TC1796",
+      "raw": "Car Bosch EDC17CP16 TC1796"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17CP50",
+      "mcu": "TC1797",
+      "raw": "Car Bosch EDC17CP50 TC1797"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "ME17.9.55",
+      "mcu": "TC1724",
+      "raw": "Car Bosch ME17.9.55 TC1724"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "DCU17PC42",
+      "mcu": "TC1724",
+      "raw": "Car Bosch DCU17PC42 TC1724"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17C08",
+      "mcu": "TC1766",
+      "raw": "Car Bosch EDC17C08 TC1766"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "ME17.9.1",
+      "mcu": "TC1796",
+      "raw": "Car Bosch ME17.9.1 TC1796"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "ME17.9.11",
+      "mcu": "TC1762",
+      "raw": "Car Bosch ME17.9.11 TC1762"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "ME17.9.11.1",
+      "mcu": "TC1762",
+      "raw": "Car Bosch ME17.9.11.1 TC1762"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "ME17.9.21",
+      "mcu": "TC1724",
+      "raw": "Car Bosch ME17.9.21 TC1724"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "ME17.9.21.1",
+      "mcu": "TC1724",
+      "raw": "Car Bosch ME17.9.21.1 TC1724"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MED17.9.8",
+      "mcu": "TC1767",
+      "raw": "Car Bosch MED17.9.8 TC1767"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MEDG17.9.8",
+      "mcu": "TC1767",
+      "raw": "Car Bosch MEDG17.9.8 TC1767"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "SIM2K-141",
+      "mcu": "MPC561",
+      "raw": "Car Continental SIM2K-141 MPC561"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "SIM2K-142",
+      "mcu": "MPC561",
+      "raw": "Car Continental SIM2K-142 MPC561"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "SIM2K-242",
+      "mcu": "TC1767",
+      "raw": "Car Continental SIM2K-242 TC1767"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "SIM2K-245",
+      "mcu": "TC1767",
+      "raw": "Car Continental SIM2K-245 TC1767"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "SIM2K-251",
+      "mcu": "TC1782",
+      "raw": "Car Continental SIM2K-251 TC1782"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "SIM2K-253",
+      "mcu": "TC1782",
+      "raw": "Car Continental SIM2K-253 TC1782"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "SIM2K-259",
+      "mcu": "TC1782",
+      "raw": "Car Continental SIM2K-259 TC1782"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "SIM2K-261",
+      "mcu": "TC1791",
+      "raw": "Car Continental SIM2K-261 TC1791"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "SIM2K-305",
+      "mcu": "TC1782",
+      "raw": "Car Continental SIM2K-305 TC1782"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Delphi",
+      "ecu": "DCM6.2AP",
+      "mcu": "MPC5674F",
+      "raw": "Car Delphi DCM6.2AP MPC5674F"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Denso",
+      "ecu": "MB275700",
+      "mcu": "SH72546",
+      "raw": "Car Denso MB275700 SH72546"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Kefico",
+      "ecu": "CPEGD2.20.1",
+      "mcu": "TC1782",
+      "raw": "Car Kefico CPEGD2.20.1 TC1782"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Kefico",
+      "ecu": "CPEGD2.20.2",
+      "mcu": "TC1782",
+      "raw": "Car Kefico CPEGD2.20.2 TC1782"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Kefico",
+      "ecu": "CPEGD2.20.3",
+      "mcu": "TC1782",
+      "raw": "Car Kefico CPEGD2.20.3 TC1782"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Kefico",
+      "ecu": "CPEGD2.20.4",
+      "mcu": "TC1782",
+      "raw": "Car Kefico CPEGD2.20.4 TC1782"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Kefico",
+      "ecu": "CPEGD3.20.1",
+      "mcu": "TC277",
+      "raw": "Car Kefico CPEGD3.20.1 TC277"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Kefico",
+      "ecu": "CPEGP3.20.1",
+      "mcu": "TC277",
+      "raw": "Car Kefico CPEGP3.20.1 TC277"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Kefico",
+      "ecu": "CPEGP3.20.2",
+      "mcu": "TC275",
+      "raw": "Car Kefico CPEGP3.20.2 TC275"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Kefico",
+      "ecu": "CPGDSH3.26.2",
+      "mcu": "TC275",
+      "raw": "Car Kefico CPGDSH3.26.2 TC275"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Kefico",
+      "ecu": "CPGPSH3.24.1",
+      "mcu": "TC275",
+      "raw": "Car Kefico CPGPSH3.24.1 TC275"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Kefico",
+      "ecu": "CPGPSH3.26.1",
+      "mcu": "TC275",
+      "raw": "Car Kefico CPGPSH3.26.1 TC275"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Kefico",
+      "ecu": "ME17.9.12",
+      "mcu": "TC1762",
+      "raw": "Car Kefico ME17.9.12 TC1762"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Kefico",
+      "ecu": "MEG17.9.12",
+      "mcu": "TC1762",
+      "raw": "Car Kefico MEG17.9.12 TC1762"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Kefico",
+      "ecu": "MEG17.9.13",
+      "mcu": "TC1762",
+      "raw": "Car Kefico MEG17.9.13 TC1762"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Kefico",
+      "ecu": "MEG17.9.21",
+      "mcu": "TC1724",
+      "raw": "Car Kefico MEG17.9.21 TC1724"
+    },
+    {
+      "category": "Moto",
+      "ecu_brand": "Bosch",
+      "ecu": "ME17.9.74",
+      "mcu": "TC1762",
+      "raw": "Moto Bosch ME17.9.74 TC1762"
+    },
+    {
+      "category": "Moto",
+      "ecu_brand": "Bosch",
+      "ecu": "MG1CA007",
+      "mcu": "SPC58N",
+      "raw": "Moto Bosch MG1CA007 SPC58N"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC16CP42",
+      "mcu": "MPC564",
+      "raw": "Car Bosch EDC16CP42 MPC564"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MED17.7.2",
+      "mcu": "TC1797",
+      "raw": "Car Bosch MED17.7.2 TC1797"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "SID310",
+      "mcu": "TC1791",
+      "raw": "Car Continental SID310 TC1791"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Delphi",
+      "ecu": "CRD3.30",
+      "mcu": "TC1797",
+      "raw": "Car Delphi CRD3.30 TC1797"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Delphi",
+      "ecu": "CRD3.7A",
+      "mcu": "TC1797",
+      "raw": "Car Delphi CRD3.7A TC1797"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Delphi",
+      "ecu": "CRD3.N5",
+      "mcu": "TC1797",
+      "raw": "Car Delphi CRD3.N5 TC1797"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Hitachi",
+      "ecu": "BEDxxx/MECxxx",
+      "mcu": "SH705x/SH725xx",
+      "raw": "Car Hitachi BEDxxx/MECxxx SH705x/SH725xx"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Hitachi",
+      "ecu": "BEM549",
+      "mcu": "R7F701xxx",
+      "raw": "Car Hitachi BEM549 R7F701xxx"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Transtron",
+      "ecu": "TTI",
+      "mcu": "SH72533",
+      "raw": "Car Transtron TTI SH72533"
+    },
+    {
+      "category": "Trucks",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17CV82",
+      "mcu": "TC1793",
+      "raw": "Trucks Bosch EDC17CV82 TC1793"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17C63",
+      "mcu": "TC1724",
+      "raw": "Car Bosch EDC17C63 TC1724"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17C83",
+      "mcu": "TC1793",
+      "raw": "Car Bosch EDC17C83 TC1793"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17CV41",
+      "mcu": "TC1797",
+      "raw": "Car Bosch EDC17CV41 TC1797"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MD1CS018",
+      "mcu": "TC375",
+      "raw": "Car Bosch MD1CS018 TC375"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Transtron",
+      "ecu": "Aurix TC265D",
+      "mcu": "TC265",
+      "raw": "Car Transtron Aurix TC265D TC265"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Transtron",
+      "ecu": "Aurix TC277T",
+      "mcu": "TC277",
+      "raw": "Car Transtron Aurix TC277T TC277"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Transtron",
+      "ecu": "TTI",
+      "mcu": "SH72544",
+      "raw": "Car Transtron TTI SH72544"
+    },
+    {
+      "category": "Trucks",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17CV41",
+      "mcu": "TC1797",
+      "raw": "Trucks Bosch EDC17CV41 TC1797"
+    },
+    {
+      "category": "Trucks",
+      "ecu_brand": "Bosch",
+      "ecu": "MD1CE108",
+      "mcu": "SPC58N",
+      "raw": "Trucks Bosch MD1CE108 SPC58N"
+    },
+    {
+      "category": "Trucks",
+      "ecu_brand": "Bosch",
+      "ecu": "MD1CS069",
+      "mcu": "TC299",
+      "raw": "Trucks Bosch MD1CS069 TC299"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Delphi",
+      "ecu": "DCM6.2AP-6D",
+      "mcu": "MPC5674F",
+      "raw": "Car Delphi DCM6.2AP-6D MPC5674F"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17CP55",
+      "mcu": "TC1793",
+      "raw": "Car Bosch EDC17CP55 TC1793"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MD1CP017",
+      "mcu": "TC298",
+      "raw": "Car Bosch MD1CP017 TC298"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MED17.8.3",
+      "mcu": "TC1797",
+      "raw": "Car Bosch MED17.8.3 TC1797"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MED17.8.31",
+      "mcu": "TC1797",
+      "raw": "Car Bosch MED17.8.31 TC1797"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MED17.8.32",
+      "mcu": "TC1793",
+      "raw": "Car Bosch MED17.8.32 TC1793"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MED17.9.7",
+      "mcu": "TC1767",
+      "raw": "Car Bosch MED17.9.7 TC1767"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MED17.9.9",
+      "mcu": "TC1793",
+      "raw": "Car Bosch MED17.9.9 TC1793"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MEDC17.9",
+      "mcu": "TC1793",
+      "raw": "Car Bosch MEDC17.9 TC1793"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MG1CS028",
+      "mcu": "TC298",
+      "raw": "Car Bosch MG1CS028 TC298"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "VC1CP103",
+      "mcu": "TC277",
+      "raw": "Car Bosch VC1CP103 TC277"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Denso",
+      "ecu": "MB279700",
+      "mcu": "SH7058",
+      "raw": "Car Denso MB279700 SH7058"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Denso",
+      "ecu": "P5.0SC",
+      "mcu": "SH7059",
+      "raw": "Car Denso P5.0SC SH7059"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Siemens",
+      "ecu": "SID204",
+      "mcu": "MPC563",
+      "raw": "Car Siemens SID204 MPC563"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17CP27",
+      "mcu": "TC1796",
+      "raw": "Car Bosch EDC17CP27 TC1796"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "ZF",
+      "ecu": "8P75PH",
+      "mcu": "SH7254x",
+      "raw": "Car ZF 8P75PH SH7254x"
+    },
+    {
+      "category": "Trucks",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17C63",
+      "mcu": "TC1724",
+      "raw": "Trucks Bosch EDC17C63 TC1724"
+    },
+    {
+      "category": "Trucks",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17C81",
+      "mcu": "TC1782",
+      "raw": "Trucks Bosch EDC17C81 TC1782"
+    },
+    {
+      "category": "Trucks",
+      "ecu_brand": "Bosch",
+      "ecu": "MD1CS089",
+      "mcu": "TC299",
+      "raw": "Trucks Bosch MD1CS089 TC299"
+    },
+    {
+      "category": "Moto",
+      "ecu_brand": "Denso",
+      "ecu": "SH7058",
+      "mcu": "SH7058",
+      "raw": "Moto Denso SH7058 SH7058"
+    },
+    {
+      "category": "Moto",
+      "ecu_brand": "Mitsubishi",
+      "ecu": "MH8115F",
+      "mcu": "SH72531",
+      "raw": "Moto Mitsubishi MH8115F SH72531"
+    },
+    {
+      "category": "Moto",
+      "ecu_brand": "Mitsubishi",
+      "ecu": "MH8610F",
+      "mcu": "RH850",
+      "raw": "Moto Mitsubishi MH8610F RH850"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17CP62",
+      "mcu": "TC1793",
+      "raw": "Car Bosch EDC17CP62 TC1793"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MEG17.9.8",
+      "mcu": "TC1767",
+      "raw": "Car Bosch MEG17.9.8 TC1767"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Delphi",
+      "ecu": "DCM3.2AP",
+      "mcu": "MPC563",
+      "raw": "Car Delphi DCM3.2AP MPC563"
+    },
+    {
+      "category": "Moto",
+      "ecu_brand": "Keihin",
+      "ecu": "KHR4",
+      "mcu": "SH72531",
+      "raw": "Moto Keihin KHR4 SH72531"
+    },
+    {
+      "category": "Moto",
+      "ecu_brand": "Keihin",
+      "ecu": "KTKS",
+      "mcu": "RH850",
+      "raw": "Moto Keihin KTKS RH850"
+    },
+    {
+      "category": "Moto",
+      "ecu_brand": "Keihin",
+      "ecu": "KTKZ2",
+      "mcu": "RH850",
+      "raw": "Moto Keihin KTKZ2 RH850"
+    },
+    {
+      "category": "Moto",
+      "ecu_brand": "Keihin",
+      "ecu": "KTKZ3",
+      "mcu": "RH850",
+      "raw": "Moto Keihin KTKZ3 RH850"
+    },
+    {
+      "category": "Agri",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17C55",
+      "mcu": "TC1767",
+      "raw": "Agri Bosch EDC17C55 TC1767"
+    },
+    {
+      "category": "Agri",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17CV45",
+      "mcu": "TC1782",
+      "raw": "Agri Bosch EDC17CV45 TC1782"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "ME17.9.7",
+      "mcu": "TC1762",
+      "raw": "Car Bosch ME17.9.7 TC1762"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MD1CP007",
+      "mcu": "TC298",
+      "raw": "Car Bosch MD1CP007 TC298"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Siemens",
+      "ecu": "SID203",
+      "mcu": "MPC563",
+      "raw": "Car Siemens SID203 MPC563"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Denso",
+      "ecu": "76F00xx",
+      "mcu": "76F00xx",
+      "raw": "Car Denso 76F00xx 76F00xx"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Denso",
+      "ecu": "Gen2",
+      "mcu": "D76F01xx",
+      "raw": "Car Denso Gen2 D76F01xx"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Denso",
+      "ecu": "Gen3",
+      "mcu": "R7F701202",
+      "raw": "Car Denso Gen3 R7F701202"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Denso",
+      "ecu": "Gen4",
+      "mcu": "R7F702002",
+      "raw": "Car Denso Gen4 R7F702002"
+    },
+    {
+      "category": "Agri",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC16C39",
+      "mcu": "MPC562",
+      "raw": "Agri Bosch EDC16C39 MPC562"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MG1CS080",
+      "mcu": "TC275",
+      "raw": "Car Bosch MG1CS080 TC275"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17C61",
+      "mcu": "TC1724",
+      "raw": "Car Bosch EDC17C61 TC1724"
+    },
+    {
+      "category": "Trucks",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17CV42",
+      "mcu": "TC1797",
+      "raw": "Trucks Bosch EDC17CV42 TC1797"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "ME7.3.2",
+      "mcu": "ST10C167",
+      "raw": "Car Bosch ME7.3.2 ST10C167"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MED17.3.4",
+      "mcu": "TC1797",
+      "raw": "Car Bosch MED17.3.4 TC1797"
+    },
+    {
+      "category": "Agri",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC16CP39",
+      "mcu": "MPC564",
+      "raw": "Agri Bosch EDC16CP39 MPC564"
+    },
+    {
+      "category": "Agri",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17C63",
+      "mcu": "TC1724",
+      "raw": "Agri Bosch EDC17C63 TC1724"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Denso",
+      "ecu": "D02",
+      "mcu": "SH72543",
+      "raw": "Car Denso D02 SH72543"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Denso",
+      "ecu": "D03",
+      "mcu": "SH72543",
+      "raw": "Car Denso D03 SH72543"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Denso",
+      "ecu": "D08",
+      "mcu": "MPC5746",
+      "raw": "Car Denso D08 MPC5746"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Denso",
+      "ecu": "PYFB",
+      "mcu": "MPC5746",
+      "raw": "Car Denso PYFB MPC5746"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Denso",
+      "ecu": "R2A",
+      "mcu": "SH7058",
+      "raw": "Car Denso R2A SH7058"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Denso",
+      "ecu": "R2A",
+      "mcu": "SH7059",
+      "raw": "Car Denso R2A SH7059"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Denso",
+      "ecu": "R2B",
+      "mcu": "SH7058",
+      "raw": "Car Denso R2B SH7058"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Denso",
+      "ecu": "R2B",
+      "mcu": "SH7059",
+      "raw": "Car Denso R2B SH7059"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Denso",
+      "ecu": "RF7",
+      "mcu": "SH7058",
+      "raw": "Car Denso RF7 SH7058"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Denso",
+      "ecu": "RF7",
+      "mcu": "SH7059",
+      "raw": "Car Denso RF7 SH7059"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Denso",
+      "ecu": "RF8",
+      "mcu": "SH7058",
+      "raw": "Car Denso RF8 SH7058"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Denso",
+      "ecu": "RF8",
+      "mcu": "SH7059",
+      "raw": "Car Denso RF8 SH7059"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Denso",
+      "ecu": "S552",
+      "mcu": "SH72546",
+      "raw": "Car Denso S552 SH72546"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Denso",
+      "ecu": "S553",
+      "mcu": "SH72546",
+      "raw": "Car Denso S553 SH72546"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Denso",
+      "ecu": "SH12",
+      "mcu": "SH72543",
+      "raw": "Car Denso SH12 SH72543"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Mitsubishi",
+      "ecu": "PAH9",
+      "mcu": "MPC5746",
+      "raw": "Car Mitsubishi PAH9 MPC5746"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Mitsubishi",
+      "ecu": "PYFA",
+      "mcu": "MPC5746",
+      "raw": "Car Mitsubishi PYFA MPC5746"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "ME17.8.32",
+      "mcu": "TC1797",
+      "raw": "Car Bosch ME17.8.32 TC1797"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "ME17.8.33",
+      "mcu": "TC1793",
+      "raw": "Car Bosch ME17.8.33 TC1793"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MED17.8.33",
+      "mcu": "TC1793",
+      "raw": "Car Bosch MED17.8.33 TC1793"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC15C0",
+      "mcu": "C167",
+      "raw": "Car Bosch EDC15C0 C167"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC15C6",
+      "mcu": "C167",
+      "raw": "Car Bosch EDC15C6 C167"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC15C6-5.70",
+      "mcu": "C167",
+      "raw": "Car Bosch EDC15C6-5.70 C167"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC16C32",
+      "mcu": "MPC562",
+      "raw": "Car Bosch EDC16C32 MPC562"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC16CP36",
+      "mcu": "MPC564",
+      "raw": "Car Bosch EDC16CP36 MPC564"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17C43",
+      "mcu": "TC1797",
+      "raw": "Car Bosch EDC17C43 TC1797"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17C66",
+      "mcu": "TC1793",
+      "raw": "Car Bosch EDC17C66 TC1793"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17CP01",
+      "mcu": "TC1796",
+      "raw": "Car Bosch EDC17CP01 TC1796"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17CP10",
+      "mcu": "TC1796",
+      "raw": "Car Bosch EDC17CP10 TC1796"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17CP46",
+      "mcu": "TC1797",
+      "raw": "Car Bosch EDC17CP46 TC1797"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17CP57",
+      "mcu": "TC1793",
+      "raw": "Car Bosch EDC17CP57 TC1793"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17CP60",
+      "mcu": "TC1793",
+      "raw": "Car Bosch EDC17CP60 TC1793"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MD1CP001",
+      "mcu": "SPC5777M",
+      "raw": "Car Bosch MD1CP001 SPC5777M"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "ME17.7.8",
+      "mcu": "TC1797",
+      "raw": "Car Bosch ME17.7.8 TC1797"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "ME9.7",
+      "mcu": "MPC563",
+      "raw": "Car Bosch ME9.7 MPC563"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MED17.7.3.1",
+      "mcu": "TC1797",
+      "raw": "Car Bosch MED17.7.3.1 TC1797"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MED17.7.7",
+      "mcu": "TC1793",
+      "raw": "Car Bosch MED17.7.7 TC1793"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MED9.7",
+      "mcu": "MPC563",
+      "raw": "Car Bosch MED9.7 MPC563"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "VGS-NAG3",
+      "mcu": "SH72560",
+      "raw": "Car Bosch VGS-NAG3 SH72560"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "EMS71",
+      "mcu": "TC277",
+      "raw": "Car Continental EMS71 TC277"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "SIM271DE2.0",
+      "mcu": "TC1796",
+      "raw": "Car Continental SIM271DE2.0 TC1796"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "VGS4-NAG2",
+      "mcu": "TC1767",
+      "raw": "Car Continental VGS4-NAG2 TC1767"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Delphi",
+      "ecu": "CPC2",
+      "mcu": "TC1793",
+      "raw": "Car Delphi CPC2 TC1793"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Delphi",
+      "ecu": "CPC2",
+      "mcu": "TC1797",
+      "raw": "Car Delphi CPC2 TC1797"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Delphi",
+      "ecu": "CRD.11",
+      "mcu": "MPC563",
+      "raw": "Car Delphi CRD.11 MPC563"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Delphi",
+      "ecu": "CRD2",
+      "mcu": "MPC5566",
+      "raw": "Car Delphi CRD2 MPC5566"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Delphi",
+      "ecu": "CRD3.10",
+      "mcu": "TC1797",
+      "raw": "Car Delphi CRD3.10 TC1797"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Delphi",
+      "ecu": "CRD3.1R",
+      "mcu": "TC1797",
+      "raw": "Car Delphi CRD3.1R TC1797"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Delphi",
+      "ecu": "CRD3.20",
+      "mcu": "TC1797",
+      "raw": "Car Delphi CRD3.20 TC1797"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Delphi",
+      "ecu": "CRD3.2R",
+      "mcu": "TC1797",
+      "raw": "Car Delphi CRD3.2R TC1797"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Delphi",
+      "ecu": "CRD3.40",
+      "mcu": "TC1797",
+      "raw": "Car Delphi CRD3.40 TC1797"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Delphi",
+      "ecu": "CRD3.50",
+      "mcu": "TC1797",
+      "raw": "Car Delphi CRD3.50 TC1797"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Delphi",
+      "ecu": "CRD3.58",
+      "mcu": "TC1797",
+      "raw": "Car Delphi CRD3.58 TC1797"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Delphi",
+      "ecu": "CRD3.59",
+      "mcu": "TC1797",
+      "raw": "Car Delphi CRD3.59 TC1797"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Delphi",
+      "ecu": "CRD3.60",
+      "mcu": "TC1797",
+      "raw": "Car Delphi CRD3.60 TC1797"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Delphi",
+      "ecu": "CRD3.E1",
+      "mcu": "TC1793",
+      "raw": "Car Delphi CRD3.E1 TC1793"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Delphi",
+      "ecu": "CRD3.F1",
+      "mcu": "TC1793",
+      "raw": "Car Delphi CRD3.F1 TC1793"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Delphi",
+      "ecu": "CRD3P.A0",
+      "mcu": "TC1797",
+      "raw": "Car Delphi CRD3P.A0 TC1797"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Delphi",
+      "ecu": "CRD3P.B0",
+      "mcu": "TC1793",
+      "raw": "Car Delphi CRD3P.B0 TC1793"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Delphi",
+      "ecu": "CRD3P.C0",
+      "mcu": "TC1793",
+      "raw": "Car Delphi CRD3P.C0 TC1793"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Delphi",
+      "ecu": "CRD3P.D1",
+      "mcu": "TC1793",
+      "raw": "Car Delphi CRD3P.D1 TC1793"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Delphi",
+      "ecu": "CRD3P.E1",
+      "mcu": "TC1793",
+      "raw": "Car Delphi CRD3P.E1 TC1793"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Delphi",
+      "ecu": "CRD3P.G0",
+      "mcu": "TC1793",
+      "raw": "Car Delphi CRD3P.G0 TC1793"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Siemens",
+      "ecu": "SIM266",
+      "mcu": "MPC561",
+      "raw": "Car Siemens SIM266 MPC561"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Siemens",
+      "ecu": "SIM4LE",
+      "mcu": "C167 (29F400)",
+      "raw": "Car Siemens SIM4LE C167 (29F400)"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Siemens",
+      "ecu": "SIM4LKE",
+      "mcu": "C167 (29F800)",
+      "raw": "Car Siemens SIM4LKE C167 (29F800)"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Siemens",
+      "ecu": "SIM4SE",
+      "mcu": "C167 (29F400)",
+      "raw": "Car Siemens SIM4SE C167 (29F400)"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Siemens",
+      "ecu": "VGSx-NAG2",
+      "mcu": "TC1767",
+      "raw": "Car Siemens VGSx-NAG2 TC1767"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MED17.2",
+      "mcu": "TC1766",
+      "raw": "Car Bosch MED17.2 TC1766"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MED17.2",
+      "mcu": "TC1796",
+      "raw": "Car Bosch MED17.2 TC1796"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MED17.2.3",
+      "mcu": "TC1793",
+      "raw": "Car Bosch MED17.2.3 TC1793"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MEV17.2",
+      "mcu": "TC1766",
+      "raw": "Car Bosch MEV17.2 TC1766"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MEV17.2",
+      "mcu": "TC1796",
+      "raw": "Car Bosch MEV17.2 TC1796"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MEV17.2.2",
+      "mcu": "TC1767",
+      "raw": "Car Bosch MEV17.2.2 TC1767"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MEVD17.2.2",
+      "mcu": "TC1796",
+      "raw": "Car Bosch MEVD17.2.2 TC1796"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MEVD17.2.2",
+      "mcu": "TC1797",
+      "raw": "Car Bosch MEVD17.2.2 TC1797"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MEVD17.2.7",
+      "mcu": "TC1797",
+      "raw": "Car Bosch MEVD17.2.7 TC1797"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Siemens",
+      "ecu": "EMS2000",
+      "mcu": "C167",
+      "raw": "Car Siemens EMS2000 C167"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17CP15",
+      "mcu": "TC1796",
+      "raw": "Car Bosch EDC17CP15 TC1796"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDG16C33",
+      "mcu": "MPC561",
+      "raw": "Car Bosch EDG16C33 MPC561"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Denso",
+      "ecu": "4D56",
+      "mcu": "SH7058",
+      "raw": "Car Denso 4D56 SH7058"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Denso",
+      "ecu": "4D56",
+      "mcu": "SH7059",
+      "raw": "Car Denso 4D56 SH7059"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Denso",
+      "ecu": "4M41",
+      "mcu": "SH7058",
+      "raw": "Car Denso 4M41 SH7058"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Denso",
+      "ecu": "4M41",
+      "mcu": "SH7059",
+      "raw": "Car Denso 4M41 SH7059"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Denso",
+      "ecu": "4N13",
+      "mcu": "SH7058",
+      "raw": "Car Denso 4N13 SH7058"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Denso",
+      "ecu": "4N13",
+      "mcu": "SH7059",
+      "raw": "Car Denso 4N13 SH7059"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Denso",
+      "ecu": "4N14",
+      "mcu": "SH7058",
+      "raw": "Car Denso 4N14 SH7058"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Denso",
+      "ecu": "4N14",
+      "mcu": "SH7059",
+      "raw": "Car Denso 4N14 SH7059"
+    },
+    {
+      "category": "Trucks",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17C49",
+      "mcu": "TC1797",
+      "raw": "Trucks Bosch EDC17C49 TC1797"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC15C3",
+      "mcu": "C167",
+      "raw": "Car Bosch EDC15C3 C167"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC16C36",
+      "mcu": "MPC562",
+      "raw": "Car Bosch EDC16C36 MPC562"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC16C36",
+      "mcu": "MPC564",
+      "raw": "Car Bosch EDC16C36 MPC564"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC16C41",
+      "mcu": "MPC562",
+      "raw": "Car Bosch EDC16C41 MPC562"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC16CP33",
+      "mcu": "MPC562/4",
+      "raw": "Car Bosch EDC16CP33 MPC562/4"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17C11",
+      "mcu": "TC1766",
+      "raw": "Car Bosch EDC17C11 TC1766"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17C45",
+      "mcu": "TC1767",
+      "raw": "Car Bosch EDC17C45 TC1767"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "ME17.9.5",
+      "mcu": "TC1762",
+      "raw": "Car Bosch ME17.9.5 TC1762"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "ME17.9.64",
+      "mcu": "TC1724",
+      "raw": "Car Bosch ME17.9.64 TC1724"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "SID309 (UDS)",
+      "mcu": "TC1767",
+      "raw": "Car Continental SID309 (UDS) TC1767"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "SID321",
+      "mcu": "TC297",
+      "raw": "Car Continental SID321 TC297"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Delphi",
+      "ecu": "DDCR",
+      "mcu": "C167",
+      "raw": "Car Delphi DDCR C167"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Denso",
+      "ecu": "D3",
+      "mcu": "SH7058",
+      "raw": "Car Denso D3 SH7058"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Denso",
+      "ecu": "D3",
+      "mcu": "SH7059",
+      "raw": "Car Denso D3 SH7059"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Denso",
+      "ecu": "H1",
+      "mcu": "SH7058",
+      "raw": "Car Denso H1 SH7058"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Denso",
+      "ecu": "H1",
+      "mcu": "SH7059",
+      "raw": "Car Denso H1 SH7059"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Denso",
+      "ecu": "HP",
+      "mcu": "SH7058",
+      "raw": "Car Denso HP SH7058"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Denso",
+      "ecu": "HP",
+      "mcu": "SH7059",
+      "raw": "Car Denso HP SH7059"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Hitachi",
+      "ecu": "BED431",
+      "mcu": "SH72533",
+      "raw": "Car Hitachi BED431 SH72533"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Hitachi",
+      "ecu": "BED434",
+      "mcu": "SH72533",
+      "raw": "Car Hitachi BED434 SH72533"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Hitachi",
+      "ecu": "BED510",
+      "mcu": "R7F701202",
+      "raw": "Car Hitachi BED510 R7F701202"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC16C9",
+      "mcu": "MPC556",
+      "raw": "Car Bosch EDC16C9 MPC556"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17C18",
+      "mcu": "TC1766",
+      "raw": "Car Bosch EDC17C18 TC1766"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "ME17.9.6",
+      "mcu": "TC1767",
+      "raw": "Car Bosch ME17.9.6 TC1767"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "ME7.6.2",
+      "mcu": "ST10F276",
+      "raw": "Car Bosch ME7.6.2 ST10F276"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Denso",
+      "ecu": "DEC",
+      "mcu": "SH7058",
+      "raw": "Car Denso DEC SH7058"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Denso",
+      "ecu": "DEC",
+      "mcu": "SH7059",
+      "raw": "Car Denso DEC SH7059"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Siemens",
+      "ecu": "SIMTEC71",
+      "mcu": "C167 (29F400)",
+      "raw": "Car Siemens SIMTEC71 C167 (29F400)"
+    },
+    {
+      "category": "Atv",
+      "ecu_brand": "Bosch",
+      "ecu": "M17.8.7",
+      "mcu": "TC1762",
+      "raw": "Atv Bosch M17.8.7 TC1762"
+    },
+    {
+      "category": "Atv",
+      "ecu_brand": "Bosch",
+      "ecu": "ME17.9.74",
+      "mcu": "TC1762",
+      "raw": "Atv Bosch ME17.9.74 TC1762"
+    },
+    {
+      "category": "Atv",
+      "ecu_brand": "Bosch",
+      "ecu": "MG1CA007",
+      "mcu": "SPC58N",
+      "raw": "Atv Bosch MG1CA007 SPC58N"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MED17.1.11",
+      "mcu": "TC1797",
+      "raw": "Car Bosch MED17.1.11 TC1797"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MG1CP007",
+      "mcu": "TC299",
+      "raw": "Car Bosch MG1CP007 TC299"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MG1CS047",
+      "mcu": "TC299",
+      "raw": "Car Bosch MG1CS047 TC299"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "SDI10.1",
+      "mcu": "TC1797",
+      "raw": "Car Continental SDI10.1 TC1797"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "SDI10.2",
+      "mcu": "TC1797",
+      "raw": "Car Continental SDI10.2 TC1797"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "SDI10.3",
+      "mcu": "TC1797",
+      "raw": "Car Continental SDI10.3 TC1797"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "SDI10.4",
+      "mcu": "TC1797",
+      "raw": "Car Continental SDI10.4 TC1797"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "SDI21.1",
+      "mcu": "TC1791",
+      "raw": "Car Continental SDI21.1 TC1791"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "SDI21.2",
+      "mcu": "TC1791",
+      "raw": "Car Continental SDI21.2 TC1791"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "SDI21.3",
+      "mcu": "TC1791",
+      "raw": "Car Continental SDI21.3 TC1791"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "SDI6",
+      "mcu": "TC1796",
+      "raw": "Car Continental SDI6 TC1796"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "SDI7",
+      "mcu": "TC1796",
+      "raw": "Car Continental SDI7 TC1796"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "SDI8",
+      "mcu": "TC1796",
+      "raw": "Car Continental SDI8 TC1796"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "SDI9",
+      "mcu": "TC1797",
+      "raw": "Car Continental SDI9 TC1797"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Siemens",
+      "ecu": "SDI3",
+      "mcu": "TC1796",
+      "raw": "Car Siemens SDI3 TC1796"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Siemens",
+      "ecu": "SDI4",
+      "mcu": "TC1796",
+      "raw": "Car Siemens SDI4 TC1796"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17CP19",
+      "mcu": "TC1766",
+      "raw": "Car Bosch EDC17CP19 TC1766"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17CP58",
+      "mcu": "TC1767",
+      "raw": "Car Bosch EDC17CP58 TC1767"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "ME17.7.20",
+      "mcu": "TC1782",
+      "raw": "Car Bosch ME17.7.20 TC1782"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "ME17.9.23",
+      "mcu": "TC1724",
+      "raw": "Car Bosch ME17.9.23 TC1724"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "EMS3190",
+      "mcu": "TC277",
+      "raw": "Car Continental EMS3190 TC277"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Getrag",
+      "ecu": "DC4",
+      "mcu": "TC1766",
+      "raw": "Car Getrag DC4 TC1766"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Hitachi",
+      "ecu": "BED50D",
+      "mcu": "R7F701202",
+      "raw": "Car Hitachi BED50D R7F701202"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Siemens",
+      "ecu": "SIM32",
+      "mcu": "SH7055",
+      "raw": "Car Siemens SIM32 SH7055"
+    },
+    {
+      "category": "Trucks",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC16C36",
+      "mcu": "MPC562",
+      "raw": "Trucks Bosch EDC16C36 MPC562"
+    },
+    {
+      "category": "Trucks",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC16C36",
+      "mcu": "MPC564",
+      "raw": "Trucks Bosch EDC16C36 MPC564"
+    },
+    {
+      "category": "Trucks",
+      "ecu_brand": "Denso",
+      "ecu": "D3",
+      "mcu": "SH7058",
+      "raw": "Trucks Denso D3 SH7058"
+    },
+    {
+      "category": "Trucks",
+      "ecu_brand": "Denso",
+      "ecu": "D3",
+      "mcu": "SH7059",
+      "raw": "Trucks Denso D3 SH7059"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17CP21",
+      "mcu": "TC1792",
+      "raw": "Car Bosch EDC17CP21 TC1792"
+    },
+    {
+      "category": "Jetski",
+      "ecu_brand": "Bosch",
+      "ecu": "ME17.8.5",
+      "mcu": "TC1762",
+      "raw": "Jetski Bosch ME17.8.5 TC1762"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17U05",
+      "mcu": "TC1796",
+      "raw": "Car Bosch EDC17U05 TC1796"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "ME17.5.20",
+      "mcu": "TC1767",
+      "raw": "Car Bosch ME17.5.20 TC1767"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "ME17.5.24",
+      "mcu": "TC1724",
+      "raw": "Car Bosch ME17.5.24 TC1724"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "ME17.5.26",
+      "mcu": "TC1724",
+      "raw": "Car Bosch ME17.5.26 TC1724"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Continental",
+      "ecu": "Simos11.1",
+      "mcu": "TC1738",
+      "raw": "Car Continental Simos11.1 TC1738"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Delphi",
+      "ecu": "DCM3.7",
+      "mcu": "SH72543",
+      "raw": "Car Delphi DCM3.7 SH72543"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Marelli",
+      "ecu": "IAW 4HV",
+      "mcu": "ST10F296",
+      "raw": "Car Marelli IAW 4HV ST10F296"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDG15C",
+      "mcu": "C167 (29F400)",
+      "raw": "Car Bosch EDG15C C167 (29F400)"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "ME7.7.0",
+      "mcu": "ST10F276",
+      "raw": "Car Bosch ME7.7.0 ST10F276"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MEG1.0",
+      "mcu": "C167 (29F400)",
+      "raw": "Car Bosch MEG1.0 C167 (29F400)"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MEG1.1",
+      "mcu": "C167 (29F400)",
+      "raw": "Car Bosch MEG1.1 C167 (29F400)"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Delphi",
+      "ecu": "DCM3.1",
+      "mcu": "MPC555",
+      "raw": "Car Delphi DCM3.1 MPC555"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Delphi",
+      "ecu": "DCM6.2AP",
+      "mcu": "SPC5673",
+      "raw": "Car Delphi DCM6.2AP SPC5673"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "ME17.9.61",
+      "mcu": "TC1724",
+      "raw": "Car Bosch ME17.9.61 TC1724"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MED17.9.63",
+      "mcu": "TC1793",
+      "raw": "Car Bosch MED17.9.63 TC1793"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MED17.9.66",
+      "mcu": "TC1793",
+      "raw": "Car Bosch MED17.9.66 TC1793"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MG1CS026",
+      "mcu": "SPC58N",
+      "raw": "Car Bosch MG1CS026 SPC58N"
+    },
+    {
+      "category": "Moto",
+      "ecu_brand": "Denso",
+      "ecu": "RH850",
+      "mcu": "R7F701201",
+      "raw": "Moto Denso RH850 R7F701201"
+    },
+    {
+      "category": "Moto",
+      "ecu_brand": "Mitsubishi",
+      "ecu": "RH850",
+      "mcu": "RH850",
+      "raw": "Moto Mitsubishi RH850 RH850"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "M17.8.4",
+      "mcu": "TC1762",
+      "raw": "Car Bosch M17.8.4 TC1762"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "ME17.9.71",
+      "mcu": "TC1724",
+      "raw": "Car Bosch ME17.9.71 TC1724"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC15C9",
+      "mcu": "C167",
+      "raw": "Car Bosch EDC15C9 C167"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC16C10",
+      "mcu": "MPC556",
+      "raw": "Car Bosch EDC16C10 MPC556"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17C47",
+      "mcu": "TC1782",
+      "raw": "Car Bosch EDC17C47 TC1782"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17C73",
+      "mcu": "TC1793",
+      "raw": "Car Bosch EDC17C73 TC1793"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17CP07",
+      "mcu": "TC1766",
+      "raw": "Car Bosch EDC17CP07 TC1766"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "EDC17CP37",
+      "mcu": "TC1766",
+      "raw": "Car Bosch EDC17CP37 TC1766"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Denso",
+      "ecu": "Gen3",
+      "mcu": "R7F701216",
+      "raw": "Car Denso Gen3 R7F701216"
+    },
+    {
+      "category": "Moto",
+      "ecu_brand": "Keihin",
+      "ecu": "KTKSv1",
+      "mcu": "RH850",
+      "raw": "Moto Keihin KTKSv1 RH850"
+    },
+    {
+      "category": "Moto",
+      "ecu_brand": "Keihin",
+      "ecu": "KTKSv2",
+      "mcu": "RH850",
+      "raw": "Moto Keihin KTKSv2 RH850"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "MG1CS088",
+      "mcu": "TC298",
+      "raw": "Car Bosch MG1CS088 TC298"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "E17.5.21",
+      "mcu": "TC1782",
+      "raw": "Car Bosch E17.5.21 TC1782"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "INVCON 3.3",
+      "mcu": "TC275",
+      "raw": "Car Bosch INVCON 3.3 TC275"
+    },
+    {
+      "category": "Car",
+      "ecu_brand": "Bosch",
+      "ecu": "ME17.5.6",
+      "mcu": "TC1767",
+      "raw": "Car Bosch ME17.5.6 TC1767"
+    }
+  ]
+}
